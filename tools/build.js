@@ -367,7 +367,13 @@ const dateOf = lastChanged();
 write('sitemap.xml',
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   built.filter((p) => p.key !== 'none')
-    .map((p) => `  <url><loc>${urlOf(p)}</loc><lastmod>${dateOf(p.file)}</lastmod></url>`)
+    // An article's lastmod is the date its words last changed (dateModified in its
+    // JSON-LD), not the last sitewide restyle: when every URL carries the same
+    // date, Google learns to ignore lastmod, and new articles wait longer to be crawled.
+    .map((p) => {
+      const words = p.article && (p.html.match(/"dateModified":\s*"(\d{4}-\d{2}-\d{2})"/) || [])[1];
+      return `  <url><loc>${urlOf(p)}</loc><lastmod>${words || dateOf(p.file)}</lastmod></url>`;
+    })
     .join('\n') +
   '\n</urlset>\n');
 console.log('wrote sitemap.xml');

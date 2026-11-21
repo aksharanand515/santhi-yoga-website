@@ -56,7 +56,7 @@ Traditional texts on *svara yoga*, the science of the breath, go further and rec
 
 **Nadi shodhana**, alternate nostril breathing, is literally "nadi cleansing". Breathing through each side in turn is meant to balance ida and pingala. It is the most important pranayama in our tradition, and it is written out in our guide to [nadi shodhana step by step](https://santhiyogaindia.com/blog/nadi-shodhana-alternate-nostril-breathing/).
 
-**Surya bhedana**, inhaling only through the right nostril, emphasises pingala, the warming side. **Chandra bhedana**, inhaling through the left, emphasises ida, the cooling side. Both are taught after nadi shodhana is steady.
+**Surya bhedana**, inhaling only through the right nostril, emphasises pingala, the warming side. **Chandra bhedana**, inhaling through the left, emphasises ida, the cooling side. Both are taught after nadi shodhana is steady. **Bhastrika**, the bellows breath, is the practice the *Hatha Yoga Pradipika* credits with opening sushumna itself; see [bhastrika pranayama step by step](https://santhiyogaindia.com/blog/bhastrika-pranayama/).
 
 **The bandhas** are said to direct prana into sushumna once the side channels are balanced; see [the three locks explained](https://santhiyogaindia.com/blog/bandhas-explained/).
 

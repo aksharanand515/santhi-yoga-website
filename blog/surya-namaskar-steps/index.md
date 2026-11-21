@@ -148,7 +148,7 @@ Traditionally, each position is accompanied by one of the twelve names of the su
 | 11 | Om Arkaya Namah | The radiant one |
 | 12 | Om Bhaskaraya Namah | The one who leads to light |
 
-A beginner can simply start with the first mantra on the first position of each round, and add more once the physical sequence feels natural.
+A beginner can simply start with the first mantra on the first position of each round, and add more once the physical sequence feels natural. For the Sanskrit script, pronunciation, the six bija mantras and the prayer said before the practice, see [Surya Namaskar mantras: the twelve names of the sun](https://santhiyogaindia.com/blog/surya-namaskar-mantras/).
 
 ## How many rounds, and how fast
 

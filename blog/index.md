@@ -100,6 +100,8 @@ Practice
 
 Traditional practices, explained and written out step by step.
 
+- [Surya Namaskar mantras: the twelve names of the sun, with meaning Sequence](https://santhiyogaindia.com/blog/surya-namaskar-mantras/)
+- [Bhastrika pranayama: the bellows breath, and how to practise it safely Pranayama](https://santhiyogaindia.com/blog/bhastrika-pranayama/)
 - [Surya Namaskar A and B, and the Hatha version: the differences Sequence](https://santhiyogaindia.com/blog/surya-namaskar-a-and-b/)
 - [Surya Namaskar benefits: what the research shows, and how many rounds to do Sequence](https://santhiyogaindia.com/blog/surya-namaskar-benefits/)
 - [What is Hatha Yoga? A teacher’s plain-English guide Hatha](https://santhiyogaindia.com/blog/hatha-yoga-explained/)

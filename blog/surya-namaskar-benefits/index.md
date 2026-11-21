@@ -132,7 +132,7 @@ Continue reading
 - [Surya Namaskar step by step: the 12 positions, breath and mantras Sequence](https://santhiyogaindia.com/blog/surya-namaskar-steps/)
 - [Surya Namaskar A and B, and the Hatha version: the differences Sequence](https://santhiyogaindia.com/blog/surya-namaskar-a-and-b/)
 - [Chandra Namaskar: the moon salutation, step by step Sequence](https://santhiyogaindia.com/blog/chandra-namaskar-moon-salutation/)
-- [The benefits of yoga: what the research actually shows Evidence](https://santhiyogaindia.com/blog/benefits-of-yoga-research/)
+- [Surya Namaskar mantras: the twelve names of the sun, with meaning Sequence](https://santhiyogaindia.com/blog/surya-namaskar-mantras/)
 
 On this page
 

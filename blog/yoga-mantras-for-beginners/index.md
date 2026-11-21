@@ -150,7 +150,7 @@ Continue reading
 - [What does Om mean? Philosophy](https://santhiyogaindia.com/blog/meaning-of-om/)
 - [Om shanti shanti shanti: why peace is said three times Philosophy](https://santhiyogaindia.com/blog/om-shanti-threefold-peace/)
 - [Japa and the mala: why 108 beads Meditation](https://santhiyogaindia.com/blog/japa-mala-108/)
-- [What does namaste mean? Philosophy](https://santhiyogaindia.com/blog/namaste-meaning/)
+- [Surya Namaskar mantras: the twelve names of the sun, with meaning Mantra](https://santhiyogaindia.com/blog/surya-namaskar-mantras/)
 
 On this page
 

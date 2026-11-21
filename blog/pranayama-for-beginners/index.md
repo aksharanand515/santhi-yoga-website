@@ -91,7 +91,7 @@ For **sheetali**, roll the tongue into a tube, breathe in through it, then close
 
 ### 6. Skull-shining breath — Kapalabhati
 
-Kapalabhati uses short, forceful exhalations driven by the abdomen, with passive inhalations. It is energising and demanding, and **best learnt with a teacher**. Do not practise it if you are pregnant, or have high blood pressure, a heart condition, a hernia, or recent abdominal surgery.
+Kapalabhati uses short, forceful exhalations driven by the abdomen, with passive inhalations. It is energising and demanding, and **best learnt with a teacher**. Do not practise it if you are pregnant, or have high blood pressure, a heart condition, a hernia, or recent abdominal surgery. Its stronger relative, [bhastrika or bellows breath](https://santhiyogaindia.com/blog/bhastrika-pranayama/), comes after it, never before.
 
 | Practice | Effect | For beginners? |
 | --- | --- | --- |

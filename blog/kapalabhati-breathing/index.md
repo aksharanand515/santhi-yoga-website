@@ -64,6 +64,8 @@ Warmth in the belly, a clear head and a sense of being awake are normal. So is a
 
 Light-headedness, tingling in the hands or a racing heart mean you have overdone it. Stop, breathe normally, and do fewer, slower exhales next time. Nothing is gained by pushing through.
 
+Once kapalabhati feels easy, its stronger relative is [bhastrika, the bellows breath](https://santhiyogaindia.com/blog/bhastrika-pranayama/), in which the inhale is made as active as the exhale.
+
 ## Who should not do it
 
 Kapalabhati raises pressure in the abdomen and, briefly, blood pressure. Leave it out if you are:
