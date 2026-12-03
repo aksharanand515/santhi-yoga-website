@@ -71,7 +71,7 @@ From **November to February** the weather is best and demand is highest, especia
 
 If you are there in August, the **Nehru Trophy Boat Race** — the long snake boats with dozens of rowers — is usually held on the second Saturday of the month on Punnamada Lake, and is one of the great sights of Kerala.
 
-Alleppey is about two hours from Fort Kochi, so it works as the last stop before flying home. There is a full route in [a seven-day Kerala itinerary](https://santhiyogaindia.com/blog/kerala-itinerary-7-days/), and ideas for the rest of your time in [things to do in Fort Kochi](https://santhiyogaindia.com/blog/things-to-do-in-fort-kochi/).
+Alleppey is about two hours from Fort Kochi (taxi, train and bus are compared in [getting from Fort Kochi to Alleppey](https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/)), so it works as the last stop before flying home. There is a full route in [a seven-day Kerala itinerary](https://santhiyogaindia.com/blog/kerala-itinerary-7-days/), and ideas for the rest of your time in [things to do in Fort Kochi](https://santhiyogaindia.com/blog/things-to-do-in-fort-kochi/).
 
 ## Common questions
 

@@ -67,7 +67,7 @@ Our classes run every day at 7:30 am and 3:30 pm. Many visitors practise here at
 
 ## Varkala
 
-Varkala is the best-known coastal yoga destination in Kerala, with cafés and retreats along a laterite cliff above the beach and plenty of schools running courses. It is lively and beautiful in the dry season, roughly November to February. In the monsoon many cliff businesses and retreats close and the sea is rough, so it is a poor choice from June to August.
+Varkala is the best-known coastal yoga destination in Kerala, with cafés and retreats along a laterite cliff above the beach and plenty of schools running courses. It is lively and beautiful in the dry season, roughly November to February. In the monsoon many cliff businesses and retreats close and the sea is rough, so it is a poor choice from June to August. From Kochi it is about 3 to 4 hours by train; see [how to get from Kochi to Varkala](https://santhiyogaindia.com/blog/kochi-to-varkala/).
 
 ## Kovalam and the backwaters
 

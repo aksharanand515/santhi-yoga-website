@@ -87,6 +87,8 @@ The town, the journey, and how to fit a daily practice into a Kerala trip.
 - [The Chinese fishing nets of Fort Kochi: a local guide Fort Kochi](https://santhiyogaindia.com/blog/chinese-fishing-nets-fort-kochi/)
 - [Is Fort Kochi worth visiting? An honest answer Planning](https://santhiyogaindia.com/blog/is-fort-kochi-worth-visiting/)
 - [Ernakulam to Fort Kochi: Water Metro, ferry or road Arriving](https://santhiyogaindia.com/blog/ernakulam-to-fort-kochi/)
+- [Fort Kochi to Alleppey: taxi, train or bus Kerala](https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/)
+- [Kochi to Varkala: train, taxi or bus Kerala](https://santhiyogaindia.com/blog/kochi-to-varkala/)
 - [Fort Kochi for solo women travellers: a practical guide Planning](https://santhiyogaindia.com/blog/solo-female-travel-fort-kochi/)
 - [New Year in Fort Kochi: a guide to the Cochin Carnival Seasons](https://santhiyogaindia.com/blog/new-year-fort-kochi-cochin-carnival/)
 - [Kochi shore excursion: Fort Kochi on your own from a cruise Arriving](https://santhiyogaindia.com/blog/kochi-cruise-shore-excursion/)
