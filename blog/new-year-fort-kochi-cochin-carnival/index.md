@@ -54,7 +54,7 @@ The carnival follows the same pattern every year: it begins around mid-December 
 
 This is the part that matters most for a comfortable New Year.
 
-- **Book accommodation early.** Rooms for the last week of December in Fort Kochi can fill months ahead, and prices rise.
+- **Book accommodation early.** Rooms for the last week of December in Fort Kochi can fill months ahead, and prices rise. More on the whole season in [Fort Kochi in December and January](https://santhiyogaindia.com/blog/fort-kochi-december-january/).
 - **Expect road closures.** On New Year’s Eve, the police usually restrict vehicles into Fort Kochi from the evening. Plan to be in town by the afternoon and to get around on foot.
 - **Ferries and the Water Metro will be packed.** If you are staying in Ernakulam, cross early and expect long queues coming back after midnight. Our [Ernakulam to Fort Kochi guide](https://santhiyogaindia.com/blog/ernakulam-to-fort-kochi/) has the options.
 - **Arrive at the Parade Ground early.** The ground fills well before midnight. Agree a meeting point with friends in case you are separated; phone networks can struggle.

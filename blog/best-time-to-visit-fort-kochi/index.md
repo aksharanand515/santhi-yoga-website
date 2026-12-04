@@ -45,7 +45,7 @@ These are long-term averages, rounded; any single year can be wetter or drier. H
 
 This is when Fort Kochi is at its most comfortable and most lively. Mornings are fresh enough to walk the old town, the sea is calm, and the sunsets over the fishing nets are clear.
 
-December is the busiest month. The [Cochin Carnival](https://santhiyogaindia.com/blog/new-year-fort-kochi-cochin-carnival/) runs in the last days of the year and ends at midnight on 31 December with the burning of the Pappanji. In the years it is held, the Kochi-Muziris Biennale, India’s largest contemporary art exhibition, fills the old warehouses from December into spring. Book your room early for late December.
+December is the busiest month. The [Cochin Carnival](https://santhiyogaindia.com/blog/new-year-fort-kochi-cochin-carnival/) runs in the last days of the year and ends at midnight on 31 December with the burning of the Pappanji. In the years it is held, the Kochi-Muziris Biennale, India’s largest contemporary art exhibition, fills the old warehouses from December into spring. Book your room early for late December; our [guide to Fort Kochi in December and January](https://santhiyogaindia.com/blog/fort-kochi-december-january/) covers Christmas, the crowds and booking.
 
 ## March to May: the hot months
 

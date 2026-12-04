@@ -92,6 +92,7 @@ The town, the journey, and how to fit a daily practice into a Kerala trip.
 - [Fort Kochi to Munnar: taxi, bus or the long way Kerala](https://santhiyogaindia.com/blog/fort-kochi-to-munnar/)
 - [Fort Kochi for solo women travellers: a practical guide Planning](https://santhiyogaindia.com/blog/solo-female-travel-fort-kochi/)
 - [New Year in Fort Kochi: a guide to the Cochin Carnival Seasons](https://santhiyogaindia.com/blog/new-year-fort-kochi-cochin-carnival/)
+- [Fort Kochi in December and January Seasons](https://santhiyogaindia.com/blog/fort-kochi-december-january/)
 - [Kochi shore excursion: Fort Kochi on your own from a cruise Arriving](https://santhiyogaindia.com/blog/kochi-cruise-shore-excursion/)
 - [Working remotely from Fort Kochi: a routine that works Longer stays](https://santhiyogaindia.com/blog/remote-work-fort-kochi/)
 - [Things to do in Fort Kochi when it rains Seasons](https://santhiyogaindia.com/blog/rainy-day-fort-kochi/)
