@@ -24,7 +24,7 @@ After a few days on the coast, Munnar comes as a shock in the best sense. You le
 
 ## Getting there
 
-Munnar is about four to five hours from Fort Kochi by road. The last part climbs steeply through rubber, cardamom and then tea, with a great many bends. Most visitors hire a car with a driver, which is comfortable and not expensive when shared. Buses run from Ernakulam and are much cheaper and slower.
+Munnar is about four to five hours from Fort Kochi by road. The last part climbs steeply through rubber, cardamom and then tea, with a great many bends. Most visitors hire a car with a driver, which is comfortable and not expensive when shared. Buses run from Ernakulam and are much cheaper and slower. Fares, the route and the stops on the way are in [getting from Fort Kochi to Munnar](https://santhiyogaindia.com/blog/fort-kochi-to-munnar/).
 
 Leave in the morning so you arrive in daylight. Hill roads in fog after dark are no pleasure. If anyone in the car gets travel-sick, put them in the front seat and stop at the waterfalls along the way. There is a full route plan in [a seven-day Kerala itinerary](https://santhiyogaindia.com/blog/kerala-itinerary-7-days/).
 

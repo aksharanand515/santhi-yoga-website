@@ -89,6 +89,7 @@ The town, the journey, and how to fit a daily practice into a Kerala trip.
 - [Ernakulam to Fort Kochi: Water Metro, ferry or road Arriving](https://santhiyogaindia.com/blog/ernakulam-to-fort-kochi/)
 - [Fort Kochi to Alleppey: taxi, train or bus Kerala](https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/)
 - [Kochi to Varkala: train, taxi or bus Kerala](https://santhiyogaindia.com/blog/kochi-to-varkala/)
+- [Fort Kochi to Munnar: taxi, bus or the long way Kerala](https://santhiyogaindia.com/blog/fort-kochi-to-munnar/)
 - [Fort Kochi for solo women travellers: a practical guide Planning](https://santhiyogaindia.com/blog/solo-female-travel-fort-kochi/)
 - [New Year in Fort Kochi: a guide to the Cochin Carnival Seasons](https://santhiyogaindia.com/blog/new-year-fort-kochi-cochin-carnival/)
 - [Kochi shore excursion: Fort Kochi on your own from a cruise Arriving](https://santhiyogaindia.com/blog/kochi-cruise-shore-excursion/)

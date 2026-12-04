@@ -93,7 +93,7 @@ Traditional Hatha Yoga every day, 7:30–9:30 am or 3:30–5:30 pm, five minutes
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
-Coming from further away? [Kochi airport to Fort Kochi](https://santhiyogaindia.com/blog/kochi-airport-to-fort-kochi/) covers the journey from the airport, and [yoga near Mattancherry and West Kochi](https://santhiyogaindia.com/blog/yoga-classes-west-kochi/) is for anyone living on this side of the harbour. Heading on south? See [Fort Kochi to Alleppey](https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/) and [Kochi to Varkala](https://santhiyogaindia.com/blog/kochi-to-varkala/).
+Coming from further away? [Kochi airport to Fort Kochi](https://santhiyogaindia.com/blog/kochi-airport-to-fort-kochi/) covers the journey from the airport, and [yoga near Mattancherry and West Kochi](https://santhiyogaindia.com/blog/yoga-classes-west-kochi/) is for anyone living on this side of the harbour. Heading on? See [Fort Kochi to Munnar](https://santhiyogaindia.com/blog/fort-kochi-to-munnar/), [Fort Kochi to Alleppey](https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/) and [Kochi to Varkala](https://santhiyogaindia.com/blog/kochi-to-varkala/).
 
 ## Common questions
 

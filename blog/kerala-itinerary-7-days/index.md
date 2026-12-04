@@ -46,7 +46,7 @@ Start here. It is about an hour and a half from the airport — the detail is in
 
 ## Days 4 and 5: Munnar
 
-The drive climbs through rubber and spice country into tea. It is genuinely beautiful and genuinely winding; if anyone in the car gets travel sick, sit them in front.
+The drive climbs through rubber and spice country into tea. It is genuinely beautiful and genuinely winding; if anyone in the car gets travel sick, sit them in front. Taxi and bus fares are in [Fort Kochi to Munnar](https://santhiyogaindia.com/blog/fort-kochi-to-munnar/).
 
 **Day 4.** Arrive, settle, walk in the tea estates near wherever you are staying. Evenings are cool and quiet.
 
