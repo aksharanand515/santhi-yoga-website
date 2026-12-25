@@ -131,7 +131,7 @@ Yes. At Santhi School of Yoga & Vedanta Studies, Master Aksharanand A S teaches 
 
 Practise with us in Fort Kochi
 
-Come and practise with us in person: our [yoga classes in Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, with no booking needed.
+Come and practise with us in person: our [yoga classes in Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

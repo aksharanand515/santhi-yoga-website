@@ -77,13 +77,13 @@ A quiet start to the year: rest at the end of class.
 
 After the noise of New Year’s Eve, the town is very quiet on the morning of 1 January. It is one of the loveliest mornings of the year to be in Fort Kochi: empty streets, cool air, the smell of the bonfire still drifting from the Parade Ground.
 
-Our classes run every day of the year, with no day off. A slow two-hour Hatha class, with a long rest at the end, is a good way to begin the new year on purpose rather than by accident. If you are awake, you are welcome, but do message us the evening before a morning class, as usual, so we can tell you where to come.
+Our classes run every day of the year, with no day off. A slow two-hour Hatha class, with a long rest at the end, is a good way to begin the new year on purpose rather than by accident. If you are awake, you are welcome: the morning class is at Secret Garden, with free pranayama and meditation from 7:30.
 
 In the busy fortnight around Christmas and New Year, it also helps to message us before coming to any class, so we know how many to expect.
 
 ## Begin the year on a mat
 
-Traditional Hatha Yoga every day, 7:30–9:30 am or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -109,7 +109,7 @@ Usually not easily. Police normally restrict vehicles into Fort Kochi from the e
 
 **Are yoga classes held on 1 January in Fort Kochi?**
 
-Yes. Santhi School of Yoga holds classes every day of the year, at 7:30 am and 3:30 pm. Message the school the evening before a morning class to confirm where it will be held.
+Yes. Santhi School of Yoga holds classes every day of the year, at 8 am and 3:30 pm. The morning class is at Secret Garden, with free pranayama and meditation from 7:30.
 
 Practise with us in Fort Kochi
 

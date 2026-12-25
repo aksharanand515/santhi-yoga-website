@@ -92,7 +92,7 @@ Daily classes
 
 ### [Drop in for a class](https://santhiyogaindia.com/services/)
 
-7:30–9:30 am and 3:30–5:30 pm, ₹700 a class, no booking and no commitment. All levels in the same room.
+8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, ₹700 a class, no booking and no commitment. All levels in the same room.
 
 Teacher training
 

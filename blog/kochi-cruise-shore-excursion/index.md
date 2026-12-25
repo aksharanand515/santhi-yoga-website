@@ -70,7 +70,7 @@ With less time, cut Mattancherry and stay in Fort Kochi proper, which is all wal
 
 Travellers who practise yoga at home often want a class while they are in India, and a cruise day can allow one, depending on the ship’s hours.
 
-- **The 7:30–9:30 am class** only works if you can be ashore very early, which few ships allow.
+- **The 8:00–9:30 am class** only works if you can be ashore very early, which few ships allow.
 - **The 3:30–5:30 pm class** suits a ship that stays into the evening. The school is in Chirattapalam, five minutes by auto from the Fort Kochi waterfront, so allow for the drive back to the port after class.
 - **A private session** is the flexible option: one to one, arranged around the hours you have ashore. It is ₹2,000. Message us with your docking and all-aboard times.
 
@@ -90,7 +90,7 @@ Hands-on teaching in Fort Kochi, a short drive from the cruise terminal.
 
 ## A class or private session on your day ashore
 
-Group classes every day at 7:30–9:30 am and 3:30–5:30 pm, ₹700 a class, or a private session arranged around your ship’s hours. Taught in English; mats provided. Message us with your docking and all-aboard times.
+Group classes every day at 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, ₹700 a class, or a private session arranged around your ship’s hours. Taught in English; mats provided. Message us with your docking and all-aboard times.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

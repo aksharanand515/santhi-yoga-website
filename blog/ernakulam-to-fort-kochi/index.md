@@ -18,7 +18,7 @@ Arriving by water brings you in past the Fort Kochi waterfront. Photo: Mohammed 
 
 In short
 
-**The quickest and most pleasant way from Ernakulam to Fort Kochi is by water.** The **Kochi Water Metro** from the High Court terminal takes about 20 minutes and costs ₹40 one way. The older **government ferry** from the main boat jetty is slower and costs only a few rupees. By road it is 35 to 40 minutes, longer at rush hour. For a **7:30 am class**, take a taxi or the first ferry; for the **3:30 pm class**, the Water Metro is ideal.
+**The quickest and most pleasant way from Ernakulam to Fort Kochi is by water.** The **Kochi Water Metro** from the High Court terminal takes about 20 minutes and costs ₹40 one way. The older **government ferry** from the main boat jetty is slower and costs only a few rupees. By road it is 35 to 40 minutes, longer at rush hour. For the **8 am class**, take a taxi or the first ferry; for the **3:30 pm class**, the Water Metro is ideal.
 
 Kochi is not one place but several, spread across a mainland and a scatter of islands. **Ernakulam** is the modern city on the mainland, with the railway stations, the malls, the Metro and most of the hotels. **Fort Kochi** is the old seaside quarter on the far side of the harbour, where the fishing nets, the heritage streets and our school are.
 
@@ -71,9 +71,9 @@ Fares and timings in Kochi change. Treat the figures here as a guide and check o
 
 Our school is in Chirattapalam, in the residential lanes of Fort Kochi, about five minutes by auto-rickshaw from the jetties. Every auto driver in Fort Kochi knows Chirattapalam.
 
-### For the 7:30 am class
+### For the 8 am class
 
-This is the one that needs planning. Either take one of the early government ferries, aiming to land in Fort Kochi by about 7:10, then an auto to the school; or book a taxi or app cab for about 6:45 am, when the roads are still clear. Some mornings the class is held at Secret Garden, an open garden nearby, from 8:00 to 9:30, so **always message us the evening before** and we will tell you where to come.
+This is the one that needs planning. Either take one of the early government ferries, aiming to land in Fort Kochi by about 7:10, then an auto to the school; or book a taxi or app cab for about 6:45 am, when the roads are still clear. The morning class is at **Secret Garden**, an open garden nearby, from 8:00 to 9:30, with free pranayama and meditation from 7:30.
 
 ### For the 3:30 pm class
 
@@ -85,11 +85,11 @@ Hands-on guidance in class. Many of our students cross from Ernakulam for it.
 
 ## Should you stay in Ernakulam or Fort Kochi?
 
-If you are in Kochi for work, shopping or an early train, Ernakulam makes sense. If you are here to see the city, practise yoga or slow down, stay in Fort Kochi: the atmosphere is there, and a 7:30 class becomes a short walk rather than a trip. Our [guide to where to stay in Fort Kochi](https://santhiyogaindia.com/blog/where-to-stay-in-fort-kochi/) compares the areas.
+If you are in Kochi for work, shopping or an early train, Ernakulam makes sense. If you are here to see the city, practise yoga or slow down, stay in Fort Kochi: the atmosphere is there, and a morning class becomes a short walk rather than a trip. Our [guide to where to stay in Fort Kochi](https://santhiyogaindia.com/blog/where-to-stay-in-fort-kochi/) compares the areas.
 
 ## Cross the water for a class
 
-Traditional Hatha Yoga every day, 7:30–9:30 am or 3:30–5:30 pm, five minutes from the Fort Kochi jetties. ₹700 a class. No booking needed. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) or 3:30–5:30 pm, five minutes from the Fort Kochi jetties. ₹700 a class. No booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -109,9 +109,9 @@ The one-way fare is ₹40. Tickets are sold at the terminal counter, and the Koc
 
 The Water Metro leaves from the High Court terminal on Marine Drive. The government ferry leaves from the main boat jetty nearby. Both arrive close to the Fort Kochi waterfront.
 
-**Can I get to a 7:30 am yoga class in Fort Kochi from Ernakulam?**
+**Can I get to an 8 am yoga class in Fort Kochi from Ernakulam?**
 
-Yes. Take an early government ferry to land by about 7:10, or a taxi at around 6:45 am, then an auto-rickshaw to Chirattapalam. Message the school the evening before, as some mornings the class is held at a nearby garden from 8:00.
+Yes. Take an early government ferry to land by about 7:10, or a taxi at around 6:45 am, then an auto-rickshaw to Secret Garden. The morning class is at Secret Garden, with free pranayama and meditation from 7:30.
 
 **Do Uber and Ola work in Fort Kochi?**
 

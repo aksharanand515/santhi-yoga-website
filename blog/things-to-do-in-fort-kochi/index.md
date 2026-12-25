@@ -73,7 +73,7 @@ By sunset the waterfront fills with families and walkers, which is a different p
 
 ### Start the day on a mat
 
-An honest mention, since you are reading this on a yoga school's website: one of the better ways to begin a day here is a traditional two-hour Hatha Yoga class in a garden pavilion. Our morning class runs 7:30 to 9:30 am and costs ₹700, with no booking and no experience needed — mats are provided. Because the morning venue sometimes moves to an open garden nearby, send us a message the evening before.
+An honest mention, since you are reading this on a yoga school's website: one of the better ways to begin a day here is a traditional two-hour Hatha Yoga class in a garden. Our morning class runs 8:00 to 9:30 am at Secret Garden, after free pranayama and meditation from 7:30, and costs ₹700, with no booking and no experience needed — mats are provided. The morning class is at Secret Garden, and anyone can join the free pranayama and meditation there from 7:30.
 
 If yoga is not your thing, a slow walk along the waterfront towards the beach does much of the same work.
 
@@ -157,7 +157,7 @@ The **Kochi-Muziris Biennale**, India's largest contemporary art exhibition, tak
 
 | Time | One day | Two days |
 | --- | --- | --- |
-| **Early morning** | Fishing nets at sunrise | **Day 1:** fishing nets at sunrise · **Day 2:** morning yoga class, 7:30 am |
+| **Early morning** | Fishing nets at sunrise | **Day 1:** fishing nets at sunrise · **Day 2:** free pranayama and meditation at 7:30, yoga class at 8 am |
 | **Morning** | St. Francis Church, Santa Cruz, heritage streets | **Day 1:** churches and heritage streets · **Day 2:** Mattancherry Palace |
 | **Late morning** | Mattancherry Palace and Synagogue (before noon) | **Day 2:** Paradesi Synagogue and Jew Town |
 | **Midday** | Long Kerala lunch, rest | Long lunch, café, gallery |
@@ -166,7 +166,7 @@ The **Kochi-Muziris Biennale**, India's largest contemporary art exhibition, tak
 
 ## Start a morning in Fort Kochi with us
 
-Traditional Hatha Yoga, 7:30–9:30 am or 3:30–5:30 pm, ₹700 a class. No booking, no experience needed. Message us the evening before a morning class.
+Traditional Hatha Yoga, 8:00–9:30 am (with free pranayama and meditation from 7:30) or 3:30–5:30 pm, ₹700 a class. No booking, no experience needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

@@ -22,7 +22,7 @@ In short
 
 "Should I come in the morning or the afternoon?" is one of the first questions people ask when they message us, and it is a good one, because the two classes feel quite different. The morning is cooler and quieter. The afternoon finds the body warmer and looser.
 
-The broader question — what is the best time of day to do yoga at all — has a traditional answer and a practical one, and they do not always agree. Our two classes run at 7:30 am and 3:30 pm; the details are in our [guide to yoga in Fort Kochi](https://santhiyogaindia.com/blog/yoga-fort-kochi-guide/).
+The broader question — what is the best time of day to do yoga at all — has a traditional answer and a practical one, and they do not always agree. Our two classes run at 8 am and 3:30 pm; the details are in our [guide to yoga in Fort Kochi](https://santhiyogaindia.com/blog/yoga-fort-kochi-guide/).
 
 **Traditional time**
 
@@ -92,9 +92,9 @@ Afternoon practice: the body is warmer and often moves more easily.
 
 |  | Morning class | Afternoon class |
 | --- | --- | --- |
-| **Time** | 7:30–9:30 am | 3:30–5:30 pm |
-| **Venue** | Usually the school; some mornings Secret Garden, 8:00–9:30 am | Always the school in Chirattapalam |
-| **Before you come** | Message us the evening before to confirm the venue | Just come |
+| **Time** | 8:00–9:30 am (free pranayama and meditation from 7:30) | 3:30–5:30 pm |
+| **Venue** | Secret Garden | Always the school in Chirattapalam |
+| **Before you come** | Come at 7:30 for the free pranayama and meditation | Just come |
 | **Feels like** | Cooler, quieter, a fresh start | Warmer body, easier range of movement |
 | **Fits a day of** | Sightseeing afterwards, before the heat | Morning sightseeing, then sunset at the fishing nets |
 | **Price** | ₹700 a class |  |
@@ -107,7 +107,7 @@ Practise anyway. Keep it gentle: slow stretches, forward bends, calm breathing s
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -131,7 +131,7 @@ The period before sunrise, often described as around an hour and a half before d
 
 ### What time are yoga classes in Fort Kochi?
 
-At Santhi Yoga, the morning class runs 7:30–9:30 am at the school, or 8:00–9:30 am on mornings when it moves to Secret Garden, and the afternoon class runs 3:30–5:30 pm at the school. Message us the evening before a morning class.
+At Santhi Yoga, the morning class runs 8:00–9:30 am at Secret Garden, after free pranayama and meditation from 7:30, and the afternoon class runs 3:30–5:30 pm at the school.
 
 ### Can I do yoga in the heat in Kerala?
 

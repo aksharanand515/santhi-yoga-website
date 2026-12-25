@@ -18,7 +18,7 @@ The slow middle of the day, which is when most people here get their best work d
 
 In short
 
-**Fort Kochi works well for remote work if you plan around three things: backup internet, the midday heat, and a routine.** Buy a local SIM with a good data plan as a backup to your accommodation’s Wi-Fi, ask whether your room has **power backup**, and do your focused work in the hot middle of the day. Many long-stay workers here build the day around a **7:30 am or 3:30 pm yoga class**, and anyone practising with us for more than a week gets 30% off.
+**Fort Kochi works well for remote work if you plan around three things: backup internet, the midday heat, and a routine.** Buy a local SIM with a good data plan as a backup to your accommodation’s Wi-Fi, ask whether your room has **power backup**, and do your focused work in the hot middle of the day. Many long-stay workers here build the day around a **8 am or 3:30 pm yoga class**, and anyone practising with us for more than a week gets 30% off.
 
 Some of the travellers who stay longest in Fort Kochi are working: on a sabbatical that turned into a working holiday, or simply taking their job somewhere warmer for a month. Fort Kochi suits them because it is calm, walkable, reasonably priced and has enough cafés and company to stop a long stay becoming lonely.
 
@@ -54,7 +54,7 @@ The single most useful thing is to stop fighting the climate. Kerala’s day has
 
 | Time | What |
 | --- | --- |
-| **7:30–9:30 am** | Yoga class, before the heat. Two hours of movement, breath and rest, then you have done something for yourself before the day begins. |
+| **7:30–9:30 am** | Free pranayama and meditation, then the yoga class, before the heat. Two hours of movement, breath and rest, then you have done something for yourself before the day begins. |
 | **9:30–10:30** | A long Kerala breakfast. |
 | **10:30 am–1 pm** | Focused work, while your head is clearest. |
 | **1–3 pm** | Lunch, then more work indoors under a fan, or a rest. This is not the time to be outside. |
@@ -85,7 +85,7 @@ India’s tourist visa and e-visa are for tourism, and the rules on working remo
 
 ## Anchor your working day with a class
 
-Traditional Hatha Yoga every day, 7:30–9:30 am and 3:30–5:30 pm. ₹700 a class, and 30% off once you have been practising with us for more than a week. No booking needed. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. ₹700 a class, and 30% off once you have been practising with us for more than a week. No booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

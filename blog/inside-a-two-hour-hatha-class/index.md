@@ -90,7 +90,7 @@ Yes. The pace is steady rather than fast, postures are offered in easier version
 
 **Do I need to book a place?**
 
-No. Classes in Fort Kochi are walk-in: come to the pavilion in Chirattapalam for the 7:30 am or 3:30 pm class and pay for the class you attend. Message us the evening before a morning class, because it sometimes moves to Secret Garden nearby.
+No. Classes in Fort Kochi are walk-in: come to Secret Garden for the 8 am class or the pavilion in Chirattapalam for the 3:30 pm class and pay for the class you attend. The morning class is at Secret Garden, with free pranayama and meditation from 7:30.
 
 **What should I eat before class?**
 

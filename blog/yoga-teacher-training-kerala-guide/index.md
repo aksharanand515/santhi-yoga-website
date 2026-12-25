@@ -107,7 +107,7 @@ Neither is better overall. Kerala is warmer, greener and quieter, with strong Ay
 
 Practise with us in Fort Kochi
 
-Not ready for a month yet? Start with our [yoga classes in Fort Kochi](https://santhiyogaindia.com/services/): two hours, every day at 7:30 am and 3:30 pm, with no booking needed.
+Not ready for a month yet? Start with our [yoga classes in Fort Kochi](https://santhiyogaindia.com/services/): every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

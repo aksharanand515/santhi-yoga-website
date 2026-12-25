@@ -64,7 +64,7 @@ For a sense of real numbers in Fort Kochi, see [what a month here actually costs
 
 Goa gives you beaches you can swim from, a large café culture, live music, markets and a social life that requires no effort at all. If you are travelling alone and want company by Tuesday, Goa delivers.
 
-Fort Kochi gives you a small historic town you can walk across in twenty minutes: Portuguese and Dutch buildings, the fishing nets, galleries, Kathakali in the evening, an art biennale, and a working harbour. The sea here is for looking at rather than swimming in. Evenings are quiet and early, which suits a 7:30 am class. Beyond the town, the backwaters and the tea hills are a few hours away — see the [7-day itinerary](https://santhiyogaindia.com/blog/kerala-itinerary-7-days/).
+Fort Kochi gives you a small historic town you can walk across in twenty minutes: Portuguese and Dutch buildings, the fishing nets, galleries, Kathakali in the evening, an art biennale, and a working harbour. The sea here is for looking at rather than swimming in. Evenings are quiet and early, which suits an 8 am class. Beyond the town, the backwaters and the tea hills are a few hours away — see the [7-day itinerary](https://santhiyogaindia.com/blog/kerala-itinerary-7-days/).
 
 ## How to choose
 
@@ -94,7 +94,7 @@ Goa is the gentler introduction: more English spoken in tourist areas, an establ
 
 Practise with us in Fort Kochi
 
-While you are in Fort Kochi, come and practise: our [yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, with no booking needed. Staying a month? Our [200-hour yoga teacher training in India](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
+While you are in Fort Kochi, come and practise: our [yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed. Staying a month? Our [200-hour yoga teacher training in India](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

@@ -18,7 +18,7 @@ Longer stays leave room for Kerala beyond the mat.
 
 In short
 
-**For a yoga holiday in Fort Kochi, stay at least a week and practise every day.** Take the 7:30 am class, see the town before the heat, rest at midday, and walk to the fishing nets at sunset. At Santhi Yoga a drop-in class is ₹700, and practising with us for more than a week gets 30% off. November to February has the best weather.
+**For a yoga holiday in Fort Kochi, stay at least a week and practise every day.** Take the 8 am class, see the town before the heat, rest at midday, and walk to the fishing nets at sunset. At Santhi Yoga a drop-in class is ₹700, and practising with us for more than a week gets 30% off. November to February has the best weather.
 
 Most visitors take one class in Fort Kochi and move on. The ones who stay for a week tell a different story. By the fourth or fifth morning, something shifts: the order of the class is familiar, the corrections start to land, and the teacher knows which knee to watch.
 
@@ -30,7 +30,7 @@ A week or more
 
 **Classes**
 
-Every day, 7:30 am or 3:30 pm
+Every day, 8 am or 3:30 pm
 
 **Class price**
 
@@ -60,7 +60,7 @@ That is the reason a week of consecutive classes teaches more than a month of oc
 
 | Time | What to do |
 | --- | --- |
-| **7:30–9:30 am** | Morning class. Message us the evening before to confirm the venue. |
+| **7:30–9:30 am** | Free pranayama and meditation at Secret Garden, then the morning class from 8:00. |
 | **9:30–10:30 am** | A light breakfast — appam, idli or fruit. |
 | **10:30 am–12:30 pm** | Sightseeing before the heat: churches, Mattancherry, the heritage streets. |
 | **12:30–3:30 pm** | A long lunch and a rest. This is how Kerala handles the midday heat. |
@@ -93,7 +93,7 @@ For the sights themselves, our [local’s guide to things to do in Fort Kochi](h
 
 ## Where to stay
 
-Choose somewhere within walking distance of Chirattapalam, so a 7:30 am class does not mean an early taxi. Fort Kochi has everything from family homestays to restored heritage buildings. Daily classes do not include accommodation; if you want everything arranged for you, our [28-day teacher training](https://santhiyogaindia.com/teacher-training/) includes accommodation and three meals a day.
+Choose somewhere within walking distance of Chirattapalam, so an 8 am class does not mean an early taxi. Fort Kochi has everything from family homestays to restored heritage buildings. Daily classes do not include accommodation; if you want everything arranged for you, our [28-day teacher training](https://santhiyogaindia.com/teacher-training/) includes accommodation and three meals a day.
 
 ## Eating around classes
 
@@ -109,7 +109,7 @@ If you would rather have the week arranged for you, our retreat project [Samya R
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

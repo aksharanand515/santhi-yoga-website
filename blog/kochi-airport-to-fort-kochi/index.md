@@ -54,7 +54,7 @@ Many international flights arrive in the small hours. Take a taxi; the ferry wil
 
 ## Finding the school
 
-We are at House No 1/1790, Chirattapalam Road, Fort Kochi, Kochi, Kerala 682001, India, walking distance from most guesthouses in the old quarter and a short auto-rickshaw ride from the Chinese fishing nets. Classes run every day at 7:30–9:30 in the morning and 3:30–5:30 in the afternoon, and there is no need to book.
+We are at House No 1/1790, Chirattapalam Road, Fort Kochi, Kochi, Kerala 682001, India, walking distance from most guesthouses in the old quarter and a short auto-rickshaw ride from the Chinese fishing nets. Classes run every day at 8:00–9:30 in the morning (after free pranayama and meditation from 7:30) and 3:30–5:30 in the afternoon, and there is no need to book.
 
 If you land in the morning, plenty of students come straight to the afternoon class — [yoga after a long flight](https://santhiyogaindia.com/blog/yoga-after-long-flight-jet-lag/) explains why that is usually a good idea. For everything else about the town, [a local's guide to Fort Kochi](https://santhiyogaindia.com/blog/things-to-do-in-fort-kochi/) is the place to start, and you can [tell us when you are arriving](https://santhiyogaindia.com/book/) if you would like a mat kept for you.
 
@@ -78,7 +78,7 @@ Take a taxi — the pre-paid counter in arrivals or a ride-hailing app. Ferries 
 
 Practise with us in Fort Kochi
 
-While you are in Fort Kochi, come and practise: our [walk-in Hatha yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, with no booking needed. Staying a month? Our [yoga teacher training in Kerala](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
+While you are in Fort Kochi, come and practise: our [walk-in Hatha yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed. Staying a month? Our [yoga teacher training in Kerala](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

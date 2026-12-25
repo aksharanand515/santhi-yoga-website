@@ -86,7 +86,7 @@ Company comes easily after class: students sharing a meal.
 
 ## A class is the easiest way to meet people
 
-A small group of travellers and locals, every day at 7:30–9:30 am and 3:30–5:30 pm. ₹700 a class. No booking, no experience needed; mats provided. Message us the evening before a morning class, or with any question at all.
+A small group of travellers and locals, every day at 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. ₹700 a class. No booking, no experience needed; mats provided. Message us with any question at all.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

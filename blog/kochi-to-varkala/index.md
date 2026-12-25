@@ -79,7 +79,7 @@ A route that works for a two-week trip: a few days in Fort Kochi with classes ea
 
 ## Practise in Fort Kochi first
 
-Traditional Hatha Yoga every day, 7:30–9:30 am and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class, mats provided, beginners welcome, no booking needed.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class, mats provided, beginners welcome, no booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

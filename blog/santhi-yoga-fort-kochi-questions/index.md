@@ -18,7 +18,7 @@ Class in the garden pavilion, Chirattapalam, Fort Kochi.
 
 In short
 
-**Santhi School of Yoga & Vedanta Studies is a traditional Hatha Yoga school and yoga studio in Chirattapalam, Fort Kochi, Kerala, led by Master Aksharanand A S.** Two-hour walk-in classes run every day at 7:30 am and 3:30 pm, in English, for all levels, at ₹700 a class. No booking is needed.
+**Santhi School of Yoga & Vedanta Studies is a traditional Hatha Yoga school and yoga studio in Chirattapalam, Fort Kochi, Kerala, led by Master Aksharanand A S.** Walk-in classes run every day at 8 am and 3:30 pm, in English, for all levels, at ₹700 a class. No booking is needed.
 
 People find us in different ways: on Google Maps, on Tripadvisor, through a guesthouse owner, or by asking an AI assistant where to practise yoga in Fort Kochi. Wherever you started, this page gathers the questions we are asked most often, with answers that are accurate and up to date.
 
@@ -38,7 +38,7 @@ House No 1/1790, Chirattapalam Road, Fort Kochi, Kochi, Kerala 682001, India
 
 **Classes**
 
-Every day, 7:30 am and 3:30 pm
+Every day, 8 am and 3:30 pm
 
 **Drop-in class**
 
@@ -59,8 +59,8 @@ Every day, 7:30 am and 3:30 pm
 | **Phone and WhatsApp** | [+91 7907714144](https://wa.me/917907714144) |
 | **Email** | [santhiyogacochin@gmail.com](mailto:santhiyogacochin@gmail.com) |
 | **Teacher** | Master Aksharanand A S (Achu), trained in the Sivananda tradition |
-| **Daily classes** | Every day: 7:30–9:30 am and 3:30–5:30 pm |
-| **Morning venue** | Usually the school; some mornings Secret Garden, 8:00–9:30 am — message the evening before |
+| **Daily classes** | Every day: 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm |
+| **Morning venue** | Secret Garden: free pranayama and meditation 7:30–8:00 am, class 8:00–9:30 am |
 | **Language** | English |
 | **Levels** | All levels, in the same class |
 | **Mats** | Provided |
@@ -74,7 +74,7 @@ Every day, 7:30 am and 3:30 pm
 
 ### When are the classes?
 
-Every day, with no day off: mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. Some mornings the class moves to Secret Garden, an open garden nearby, from 8:00–9:30 am, so send a message the evening before a morning class. The afternoon class is always at the school.
+Every day, with no day off: mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. Mornings are at Secret Garden, an open garden nearby, where anyone can join the free pranayama and meditation from 7:30. The afternoon class is always at the school.
 
 ### What happens in a class?
 
@@ -132,12 +132,12 @@ Read what students say on independent sites, including [Tripadvisor](https://www
 ## How to join
 
 1. **Send a message** on WhatsApp (+91 7907714144), call, or email santhiyogacochin@gmail.com.
-2. **For a morning class**, message the evening before so we can tell you the venue.
+2. **For a morning class**, come to Secret Garden; arrive by 7:30 for the free pranayama and meditation.
 3. **For an afternoon class**, simply come to the school in Chirattapalam at 3:30 pm.
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -147,11 +147,11 @@ For a wider view of the options in town, read [the best yoga in Fort Kochi, and 
 
 ### Where is Santhi Yoga in Fort Kochi?
 
-Santhi School of Yoga & Vedanta Studies is at House No 1/1790, Chirattapalam Road, Fort Kochi, Kochi, Kerala 682001. Some mornings the class is held at Secret Garden, an open garden nearby, so message +91 7907714144 the evening before a morning class.
+Santhi School of Yoga & Vedanta Studies is at House No 1/1790, Chirattapalam Road, Fort Kochi, Kochi, Kerala 682001. The morning class is held at Secret Garden, an open garden nearby, with free pranayama and meditation from 7:30 am.
 
 ### What time are classes at Santhi Yoga?
 
-Every day, with no day off: 7:30–9:30 am and 3:30–5:30 pm. On mornings when the class moves to Secret Garden it runs 8:00–9:30 am.
+Every day, with no day off: 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. The morning class is at Secret Garden; the afternoon class is at the school.
 
 ### How much does a class at Santhi Yoga cost?
 

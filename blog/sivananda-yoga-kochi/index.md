@@ -107,13 +107,13 @@ If you want the full, official experience — a residential stay, the complete d
 
 ## Practising in the tradition in Fort Kochi
 
-Our classes follow the traditional rhythm I was trained in: an opening relaxation to settle the body and mind, then pranayama and Surya Namaskar, then postures for every level, and a deep final relaxation. They run for two hours, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm, in English, with all levels welcome. A drop-in class is ₹700.
+Our classes follow the traditional rhythm I was trained in: an opening relaxation to settle the body and mind, then pranayama and Surya Namaskar, then postures for every level, and a deep final relaxation. They run mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm, in English, with all levels welcome. A drop-in class is ₹700.
 
 We teach in our own way, as an independent school, and we do not use the Sivananda name for our courses. But if what drew you to Sivananda yoga was its patience, its breath-led pace and its sense that yoga is more than exercise, you will recognise it here.
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

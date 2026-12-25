@@ -112,7 +112,7 @@ Leave the phone in another room until you have finished. That one change does mo
 5. **Get daylight soon after waking,** or as soon as the sun is up.
 6. **Have one reason to get up:** a practice you look forward to, not just an alarm.
 
-Expect three or four weeks before it feels natural. If you are staying in Fort Kochi, the 7:30 am class gives your early morning a destination, with time before it for your own quiet practice.
+Expect three or four weeks before it feels natural. If you are staying in Fort Kochi, the 8 am class gives your early morning a destination, with time before it for your own quiet practice.
 
 ## When is early rising not right for you?
 
@@ -125,7 +125,7 @@ The spirit of brahma muhurta is a quiet, unhurried start to the day, given to pr
 
 ## Start your mornings with practice
 
-Traditional two-hour Hatha classes in Fort Kochi every day at 7:30 am, and again at 3:30 pm. All levels, no booking needed.
+Traditional Hatha classes in Fort Kochi every day at 8 am, after free pranayama and meditation from 7:30, and again at 3:30 pm. All levels, no booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

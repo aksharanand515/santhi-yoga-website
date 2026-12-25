@@ -18,17 +18,17 @@ The Chinese fishing nets, a short walk from the shala
 
 In short
 
-A good slow morning in Fort Kochi: the 7:30 yoga class in Chirattapalam before the heat, a proper Kerala breakfast around 9:30, the Chinese fishing nets at about 10:30, the old lanes until midday, then a rice meal and a genuine rest through the hottest hours. The afternoon class at 3:30 and sunset at the waterfront close it.
+A good slow morning in Fort Kochi: free pranayama and meditation at 7:30 and the 8:00 yoga class at Secret Garden before the heat, a proper Kerala breakfast around 9:30, the Chinese fishing nets at about 10:30, the old lanes until midday, then a rice meal and a genuine rest through the hottest hours. The afternoon class at 3:30 and sunset at the waterfront close it.
 
 Fort Kochi rewards people who move slowly. It is a small, flat peninsula at the mouth of one of the oldest working harbours on the Malabar coast, and nearly everything worth seeing can be reached on foot — if you let it take the morning.
 
 This is how we would spend one.
 
-## 7:30 — Practise first
+## 7:30 — Breathe, then practise
 
-Start before the town does. The morning class at the shala in Chirattapalam begins at 7:30, while the lanes are still being swept and the heat has not yet arrived. Two hours of breath, posture and a long relaxation is a strange but excellent way to meet a new place: you step out afterwards with your senses turned up. There is a walk through the whole session in [inside a two-hour Hatha class](https://santhiyogaindia.com/blog/inside-a-two-hour-hatha-class/).
+Start before the town does. At 7:30 there is pranayama and meditation at Secret Garden, free and open to anyone, while the lanes are still being swept and the heat has not yet arrived. The Hatha class follows at 8:00. Breath, posture and a long relaxation is a strange but excellent way to meet a new place: you step out afterwards with your senses turned up. There is a walk through the whole session in [inside a two-hour Hatha class](https://santhiyogaindia.com/blog/inside-a-two-hour-hatha-class/).
 
-*Some mornings the class moves to Secret Garden in Fort Kochi. Send us a WhatsApp message the evening before and we will tell you where.*
+*The morning practice is held at Secret Garden, an open garden in Fort Kochi.*
 
 ## 9:30 — Breakfast, properly
 
@@ -107,7 +107,7 @@ Continue reading
 
 On this page
 
-1. 7:30 — practise first
+1. 7:30 — breathe, then practise
 2. 9:30 — breakfast, properly
 3. 10:30 — the fishing nets
 4. 11:15 — the old lanes

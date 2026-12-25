@@ -105,13 +105,13 @@ The closing stillness of a class is where many people first taste meditation.
 
 ## Meditation in our classes
 
-Every one of our classes in Fort Kochi includes conscious breathing and a closing stillness, taught in English to all levels, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. It is a gentle way to experience meditation with a teacher in the room.
+Every one of our classes in Fort Kochi includes conscious breathing and a closing stillness, taught in English to all levels, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. It is a gentle way to experience meditation with a teacher in the room.
 
 **We also run a separate meditation class.** Its timing depends on the season and on availability, so message us to ask when the next one is. For more focused learning, we run workshops on pranayama and mudras, and private sessions can focus on the breath. If the philosophy behind the practice interests you, our guide to [the Sivananda tradition](https://santhiyogaindia.com/blog/sivananda-yoga-kochi/) explains the five points of yoga, in which meditation is one.
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

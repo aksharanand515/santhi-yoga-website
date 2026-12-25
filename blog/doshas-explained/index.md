@@ -54,7 +54,7 @@ Pitta governs transformation: digestion, metabolism, body temperature, and the d
 
 Aggravated, it shows up as heat — acidity and heartburn, skin rashes, inflammation — and as irritability, impatience, sharpness with other people and perfectionism. Hot weather, spicy and sour food, missed meals, alcohol and competitive pressure all raise it. Kerala in April raises it in almost everybody.
 
-**Settled by:** cooling, sweetness, shade, moderation, and not practising in the hottest part of the day. This is why a 7:30 am or 3:30 pm class makes sense here and a midday one would not.
+**Settled by:** cooling, sweetness, shade, moderation, and not practising in the hottest part of the day. This is why a 8 am or 3:30 pm class makes sense here and a midday one would not.
 
 ## Kapha: water and earth
 
@@ -120,7 +120,7 @@ Its dietary and lifestyle guidance is generally sensible. Be more careful with h
 
 Practise with us in Fort Kochi
 
-If you would like to go further than an article can take you, our [yoga classes in Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, and our [200-hour yoga teacher training in Kerala](https://santhiyogaindia.com/teacher-training/) is a 28-day course with four batches in 2027.
+If you would like to go further than an article can take you, our [yoga classes in Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, and our [200-hour yoga teacher training in Kerala](https://santhiyogaindia.com/teacher-training/) is a 28-day course with four batches in 2027.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

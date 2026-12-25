@@ -119,7 +119,7 @@ Most men notice better sleep and less stiffness within the first few weeks. Our 
 
 ## Try a class in Fort Kochi
 
-Traditional two-hour Hatha classes for all levels, every day at 7:30 am and 3:30 pm. Stiff beginners very welcome. No booking needed, mats provided.
+Traditional Hatha classes for all levels, every day at 8 am and 3:30 pm. Stiff beginners very welcome. No booking needed, mats provided.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

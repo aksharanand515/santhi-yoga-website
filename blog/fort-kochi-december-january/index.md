@@ -73,7 +73,7 @@ The quiet end of a class. In the busiest weeks, two hours on the mat is the calm
 
 The crowds in Fort Kochi gather in a few places at a few times of day: the beach and the nets at sunset, Jew Town at midday, the Parade Ground on New Year’s Eve. The rest of the town, and the rest of the day, stays much as it always is.
 
-- **Start early.** At 7 am the streets are empty, the light is soft and the nets are working. The **7:30 am Hatha class** fits neatly into that hour.
+- **Start early.** At 7 am the streets are empty, the light is soft and the nets are working. The **8 am Hatha class** fits neatly into that hour.
 - **Stay in the lanes.** Chirattapalam, Calvathy and the streets behind the churches are residential and quiet even in late December.
 - **Go out of town in the middle of the season.** The days around Christmas are a good time for a trip to [Munnar](https://santhiyogaindia.com/blog/fort-kochi-to-munnar/) or [the backwaters](https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/), coming back for New Year’s Eve.
 - **Enjoy the first morning of the year.** After the noise of the night before, 1 January dawns very quiet. It is one of the loveliest mornings to be in Fort Kochi.
@@ -82,13 +82,13 @@ The crowds in Fort Kochi gather in a few places at a few times of day: the beach
 
 For practice, these are the most comfortable months of the year. The mornings are fresh, the pavilion is cool, and there is no rain on the roof.
 
-Our **daily Hatha classes** run through the season, every day at 7:30 am and 3:30 pm. They are two hours long, taught in English, and open to beginners. Over Christmas Day and New Year’s Day the timing can change, so message us ahead. Some mornings the class moves to a garden nearby from 8:00; we will tell you where to come.
+Our **daily Hatha classes** run through the season, every day at 8 am and 3:30 pm. They are two hours long, taught in English, and open to beginners. Over Christmas Day and New Year’s Day the timing can change, so message us ahead. Mornings are at Secret Garden, with free pranayama and meditation from 7:30 before the 8:00 class.
 
 January is also when our first [200-hour yoga teacher training of 2027](https://santhiyogaindia.com/teacher-training/) runs, from 1 to 28 January, so the school is at its fullest and most lively. If you are thinking about training, the best weather of the year is a good reason to start then.
 
 ## Start the day quietly
 
-Traditional Hatha Yoga every day, 7:30–9:30 am and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class, mats provided, beginners welcome, no booking needed. Message us about Christmas and New Year timings.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class, mats provided, beginners welcome, no booking needed. Message us about Christmas and New Year timings.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -112,7 +112,7 @@ For the week from Christmas to New Year, book your room as early as you can, ide
 
 **Do yoga classes run over Christmas and New Year?**
 
-Yes, the daily Hatha classes at 7:30 am and 3:30 pm run through the season. Message the school ahead about Christmas Day and New Year's Day, when the timing can change.
+Yes, the daily Hatha classes at 8 am and 3:30 pm run through the season. Message the school ahead about Christmas Day and New Year's Day, when the timing can change.
 
 Practise with us in Fort Kochi
 

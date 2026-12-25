@@ -105,7 +105,7 @@ Choose somewhere you can go daily. A week of consecutive classes with one teache
 
 ## Where our classes fit
 
-We are a traditional Hatha school in Chirattapalam, Fort Kochi. Classes last two hours, run mornings 7:30–9:30 am and afternoons 3:30–5:30 pm, are taught in English, and mix all levels in one room with hands-on guidance. A drop-in class is ₹700, and you do not need to book.
+We are a traditional Hatha school in Chirattapalam, Fort Kochi. Classes run mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm, are taught in English, and mix all levels in one room with hands-on guidance. A drop-in class is ₹700, and you do not need to book.
 
 We suit visitors who want a real class rather than a performance, residents who want traditional depth and are happy to travel for it, and anyone thinking about a teacher training. We are the wrong choice if you need a class near your home in Kakkanad at 6 am every day, or if you are looking specifically for aerial or hot yoga. In that case, find a studio that teaches exactly that, and come to us for a weekend class when you want something slower.
 
@@ -113,7 +113,7 @@ If money is part of the decision, our breakdown of [what yoga classes cost in Ko
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -135,7 +135,7 @@ The official Sivananda centres in Kerala are in Trivandrum and at Neyyar Dam. In
 
 ### Can a tourist join a single yoga class in Fort Kochi?
 
-Yes. Many classes in Fort Kochi are walk-in. At Santhi Yoga you can join any morning or afternoon class without booking; message us the evening before a morning class, because the venue occasionally changes.
+Yes. Many classes in Fort Kochi are walk-in. At Santhi Yoga you can join any morning or afternoon class without booking. Mornings are at Secret Garden, where anyone can join the free pranayama and meditation from 7:30.
 
 ### How long should a yoga class be?
 

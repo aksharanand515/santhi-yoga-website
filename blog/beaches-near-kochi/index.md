@@ -79,7 +79,7 @@ Kerala’s beaches are family places. Swimwear is fine in the water at Cherai an
 
 ## A beach day around your practice
 
-A good rhythm, and the one many of our students follow: the 7:30 am Hatha class, a quick breakfast, the ferry to Vypin by 10:30, a swim and a long lunch at Cherai, and back in Fort Kochi for the sunset. If you are here for longer, our [daily yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every morning and afternoon, so a beach day costs you only one of them.
+A good rhythm, and the one many of our students follow: the 8 am Hatha class, a quick breakfast, the ferry to Vypin by 10:30, a swim and a long lunch at Cherai, and back in Fort Kochi for the sunset. If you are here for longer, our [daily yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every morning and afternoon, so a beach day costs you only one of them.
 
 ## Common questions
 

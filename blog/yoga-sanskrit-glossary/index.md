@@ -208,7 +208,7 @@ On our 28-day [teacher training in Fort Kochi](https://santhiyogaindia.com/teach
 
 ## Hear it in a real class
 
-Traditional Hatha classes in Fort Kochi, taught in English with the Sanskrit names alongside. Daily at 7:30 am and 3:30 pm, all levels.
+Traditional Hatha classes in Fort Kochi, taught in English with the Sanskrit names alongside. Daily at 8 am and 3:30 pm, all levels.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

@@ -1,6 +1,6 @@
 ---
 title: "Daily Yoga Classes near Mattancherry and Thoppumpady"
-description: "Daily two-hour walk-in Hatha classes in Fort Kochi at 7:30 am and 3:30 pm, a short ride from Mattancherry, Thoppumpady, Palluruthy and Vypin. No booking."
+description: "Daily walk-in Hatha classes in Fort Kochi at 8 am and 3:30 pm, a short ride from Mattancherry, Thoppumpady, Palluruthy and Vypin. No booking."
 url: https://santhiyogaindia.com/blog/yoga-classes-west-kochi/
 ---
 
@@ -18,7 +18,7 @@ A daily class in our garden pavilion in Chirattapalam, Fort Kochi.
 
 In short
 
-**Santhi School of Yoga holds a two-hour walk-in Hatha Yoga class every day at 7:30 am and 3:30 pm in Chirattapalam, Fort Kochi**, a short ride from Mattancherry, Thoppumpady, Palluruthy, Willingdon Island and, by ferry, Vypin. No booking or experience is needed, mats are provided, and classes are taught in English in a small group. A class is ₹700, and anyone practising with us for more than a week gets **30% off**.
+**Santhi School of Yoga holds a walk-in Hatha Yoga class every day at 8 am and 3:30 pm in Chirattapalam, Fort Kochi**, a short ride from Mattancherry, Thoppumpady, Palluruthy, Willingdon Island and, by ferry, Vypin. No booking or experience is needed, mats are provided, and classes are taught in English in a small group. A class is ₹700, and anyone practising with us for more than a week gets **30% off**.
 
 When people in Kochi search for a yoga class, they are usually shown studios in Kakkanad, Edappally or Panampilly Nagar, on the mainland, a long drive from West Kochi in traffic. It is easy to assume there is nothing closer.
 
@@ -73,7 +73,7 @@ The school is on Chirattapalam Road, in the residential lanes of Fort Kochi. Aut
 | **Vypin** | The short ferry from Vypin to Fort Kochi, then a five-minute auto. |
 | **Ernakulam** | Water Metro from High Court to Fort Kochi, about 20 minutes. See [Ernakulam to Fort Kochi](https://santhiyogaindia.com/blog/ernakulam-to-fort-kochi/). |
 
-**For the morning class:** some mornings the class is held at Secret Garden, an open garden nearby, from 8:00 to 9:30 am. Please message us the evening before and we will tell you where to come. **For the afternoon class**, just come to the school at 3:30.
+**For the morning class:** the class is held at Secret Garden, an open garden nearby, from 8:00 to 9:30 am, and anyone can join the free pranayama and meditation there from 7:30. **For the afternoon class**, just come to the school at 3:30.
 
 ![A teacher giving a hands-on adjustment during a yoga class in Fort Kochi](https://santhiyogaindia.com/assets/img/hands-on-yoga-adjustment-fort-kochi-800.webp)
 
@@ -94,7 +94,7 @@ Many people start yoga from videos, and that is better than nothing. But a video
 
 ## Come to a class this week
 
-Every day, 7:30–9:30 am and 3:30–5:30 pm, in Chirattapalam, Fort Kochi. ₹700 a class, and 30% off once you have been practising with us for more than a week. No booking needed. Message us the evening before a morning class.
+Every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, in Chirattapalam, Fort Kochi. ₹700 a class, and 30% off once you have been practising with us for more than a week. No booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -104,7 +104,7 @@ Comparing classes across the city? [Yoga classes in Kochi: how to choose the rig
 
 **Is there a yoga class near Mattancherry?**
 
-Yes. Santhi School of Yoga, on Chirattapalam Road in Fort Kochi, holds two-hour walk-in Hatha Yoga classes every day at 7:30 am and 3:30 pm, a short auto ride from Mattancherry.
+Yes. Santhi School of Yoga, on Chirattapalam Road in Fort Kochi, holds walk-in Hatha Yoga classes every day at 8 am and 3:30 pm, a short auto ride from Mattancherry.
 
 **How much is a yoga class in Fort Kochi?**
 
@@ -112,7 +112,7 @@ At Santhi School of Yoga a two-hour group class is ₹700. A private session is 
 
 **Do I need to book a yoga class in Fort Kochi?**
 
-No booking is needed for the daily group class. For the 7:30 am class, message the school the evening before, as some mornings it is held at a nearby garden from 8:00.
+No booking is needed for the daily group class. The morning class is at Secret Garden from 8:00, with free pranayama and meditation from 7:30.
 
 **Are the classes suitable for beginners?**
 

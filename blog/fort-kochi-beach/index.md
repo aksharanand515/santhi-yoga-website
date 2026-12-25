@@ -40,7 +40,7 @@ Lifeguards are posted at the main stretch, and you will see signs and whistles i
 
 Early morning is the beach at its best. The air is cool, the light is soft, and the walkway belongs to walkers, a few joggers and the fishermen starting work on the nets. Between about 6 and 7 am, you will have long stretches almost to yourself.
 
-It is also a good hour to arrive at a morning yoga class with a clear head. Our class begins at 7:30 am in Chirattapalam, about twenty minutes’ walk inland, and a slow walk along the sea is as good a warm-up as any.
+It is also a good hour to arrive at a morning yoga class with a clear head. Our morning practice begins at 7:30 am with free pranayama and meditation at Secret Garden, then the class at 8:00, and a slow walk along the sea is as good a warm-up as any.
 
 ### At sunset
 
@@ -96,7 +96,7 @@ From June to September, the monsoon makes the whole Kerala coast rough. Swimming
 
 ## Walk the beach, then come to class
 
-Traditional Hatha Yoga every day, 7:30–9:30 am or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

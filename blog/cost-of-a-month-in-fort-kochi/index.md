@@ -41,7 +41,7 @@ This is the biggest line, and the one where staying a month changes things most.
 - **A small studio or apartment**, if you are staying longer: ₹18,000–30,000, usually needing a deposit.
 - **Heritage hotels** are a different market entirely and are priced by the night.
 
-Two practical notes. First, arrive with a few nights booked and look at rooms in person before committing to a month; Fort Kochi is small and walkable, and what a place is like at 6 am matters when you have a 7:30 class. Second, December and early January are peak season, so a month starting in late January is cheaper than one starting on the 20th of December. [Where to stay in Fort Kochi](https://santhiyogaindia.com/blog/where-to-stay-in-fort-kochi/) covers the areas.
+Two practical notes. First, arrive with a few nights booked and look at rooms in person before committing to a month; Fort Kochi is small and walkable, and what a place is like at 6 am matters when you have a morning class. Second, December and early January are peak season, so a month starting in late January is cheaper than one starting on the 20th of December. [Where to stay in Fort Kochi](https://santhiyogaindia.com/blog/where-to-stay-in-fort-kochi/) covers the areas.
 
 ## Food
 

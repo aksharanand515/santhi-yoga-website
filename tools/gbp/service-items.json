@@ -28,7 +28,7 @@
     },
     {
       "service_type_id": "job_type_id:morning_flow",
-      "description": "Early morning yoga in Fort Kochi from 7:30 am, every day: a steady start with asana, pranayama and meditation.",
+      "description": "Morning yoga at Secret Garden, Fort Kochi, every day: free pranayama and meditation from 7:30 am, open to anyone, then the Hatha class from 8:00 to 9:30 am.",
       "price": { "currency_code": "INR", "amount": 500 }
     },
     {
@@ -64,7 +64,7 @@
     {
       "category_id": "gcid:yoga_studio",
       "display_name": "Drop-In Yoga Class",
-      "description": "A single two-hour morning or evening Hatha Yoga class in Fort Kochi, every day at 7:30 am and 3:30 pm. Open to visitors and complete beginners. No booking, membership or experience needed; mats provided.",
+      "description": "A single Hatha Yoga class in Fort Kochi, every day: 8:00-9:30 am at Secret Garden (with free pranayama and meditation from 7:30) or 3:30-5:30 pm at the school. Open to visitors and complete beginners. No booking, membership or experience needed; mats provided.",
       "language_code": "en",
       "price": { "currency_code": "INR", "amount": 500 }
     },

@@ -84,7 +84,7 @@ Buy spices here rather than in the airport: cardamom, black pepper and cinnamon 
 - **Rain:** in the monsoon, Mattancherry is one of the best [rainy-day plans in Fort Kochi](https://santhiyogaindia.com/blog/rainy-day-fort-kochi/), since most of it is indoors.
 - **Women travelling alone:** it is a busy, friendly area by day. Our [solo female travel guide](https://santhiyogaindia.com/blog/solo-female-travel-fort-kochi/) has more.
 
-If you are in town for a few days, combine your mornings in Mattancherry with an afternoon class. Our [daily Hatha yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run at 7:30 am and 3:30 pm, so you can practise and still see the town.
+If you are in town for a few days, combine your mornings in Mattancherry with an afternoon class. Our [daily Hatha yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run at 8 am and 3:30 pm, so you can practise and still see the town.
 
 ## Common questions
 

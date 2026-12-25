@@ -112,11 +112,11 @@ Kapalabhati uses short, forceful exhalations driven by the abdomen, with passive
 
 ## Pranayama in our classes
 
-Every daily class at Santhi Yoga in Fort Kochi includes pranayama, after the opening relaxation and before the Sun Salutation, so you learn it with a teacher watching. We also run workshops focused on pranayama, and private sessions can centre on the breath. Classes run every day at 7:30 am and 3:30 pm.
+Every daily class at Santhi Yoga in Fort Kochi includes pranayama, after the opening relaxation and before the Sun Salutation, so you learn it with a teacher watching. We also run workshops focused on pranayama, and private sessions can centre on the breath. Classes run every day at 8 am and 3:30 pm.
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

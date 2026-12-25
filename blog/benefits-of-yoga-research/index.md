@@ -172,7 +172,7 @@ A practical reading of that: two or three real sessions a week, kept up for thre
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha classes with postures, breathing and a long relaxation, every day at 7:30 am and 3:30 pm. All levels, no booking needed.
+Traditional Hatha classes with postures, breathing and a long relaxation, every day at 8 am and 3:30 pm. All levels, no booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

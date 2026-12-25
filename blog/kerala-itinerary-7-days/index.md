@@ -42,7 +42,7 @@ Start here. It is about an hour and a half from the airport — the detail is in
 
 **Day 2.** The old town properly: the lanes of lime-washed houses, St Francis Church, the Dutch Palace and the synagogue in Mattancherry, and Jew Town for the spice warehouses. A Kathakali performance in the evening — arrive an hour early to watch the make-up being applied, which is the better half. There is a full local guide in [things to do in Fort Kochi](https://santhiyogaindia.com/blog/things-to-do-in-fort-kochi/).
 
-**Day 3.** A slower morning, then drive to Munnar after lunch — or stay a third night if you would rather do [a proper slow morning](https://santhiyogaindia.com/blog/a-morning-in-fort-kochi/) first. If you are here to practise, the 7:30 class fits neatly before a midday departure.
+**Day 3.** A slower morning, then drive to Munnar after lunch — or stay a third night if you would rather do [a proper slow morning](https://santhiyogaindia.com/blog/a-morning-in-fort-kochi/) first. If you are here to practise, the morning class fits neatly before a midday departure.
 
 ## Days 4 and 5: Munnar
 
@@ -86,7 +86,7 @@ More detail in [the best time to visit Kerala](https://santhiyogaindia.com/blog/
 
 **If you want a beach instead of the hills:** Fort Kochi 3 nights, Alleppey 2, then Marari beach 2. Almost no driving, and the most restful version of the week.
 
-**If you want to practise rather than sightsee:** stay in Fort Kochi the whole week, take the 7:30 and 3:30 classes daily, and use the afternoons for the town and one day trip. It sounds like less of a holiday and is usually remembered as more of one — [a week of yoga in Fort Kochi](https://santhiyogaindia.com/blog/yoga-holiday-fort-kochi/) sets it out. Classes are 30% off for stays over a week, and you can walk in without booking.
+**If you want to practise rather than sightsee:** stay in Fort Kochi the whole week, take the 8:00 and 3:30 classes daily, and use the afternoons for the town and one day trip. It sounds like less of a holiday and is usually remembered as more of one — [a week of yoga in Fort Kochi](https://santhiyogaindia.com/blog/yoga-holiday-fort-kochi/) sets it out. Classes are 30% off for stays over a week, and you can walk in without booking.
 
 Each stop has its own guide: [Munnar and the tea hills](https://santhiyogaindia.com/blog/munnar-travel-guide/), and [the Alleppey backwaters, houseboat or homestay](https://santhiyogaindia.com/blog/alleppey-backwaters-guide/).
 
@@ -110,7 +110,7 @@ Not necessarily. Houseboats are comfortable but large, and they cannot enter the
 
 Practise with us in Fort Kochi
 
-While you are in Fort Kochi, come and practise: our [daily yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, with no booking needed. Staying a month? Our [200-hour yoga teacher training in Kerala](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
+While you are in Fort Kochi, come and practise: our [daily yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed. Staying a month? Our [200-hour yoga teacher training in Kerala](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

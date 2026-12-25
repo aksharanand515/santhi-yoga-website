@@ -1,6 +1,6 @@
 # Santhi School of Yoga & Vedanta Studies
 
-> A traditional Hatha Yoga school and yoga studio in Chirattapalam, Fort Kochi, Kerala, India, led by Master Aksharanand A S (known as Achu), who trained in the Sivananda tradition. Two-hour walk-in yoga classes run every day at 7:30 am and 3:30 pm, taught in English, for all levels.
+> A traditional Hatha Yoga school and yoga studio in Chirattapalam, Fort Kochi, Kerala, India, led by Master Aksharanand A S (known as Achu), who trained in the Sivananda tradition. Walk-in yoga classes run every day at 8 am and 3:30 pm, taught in English, for all levels.
 
 ## Key facts (updated {{updated}})
 
@@ -8,7 +8,7 @@
 - Address: House No 1/1790, Chirattapalam Road, Fort Kochi, Kochi, Kerala 682001, India. Google Maps: https://maps.app.goo.gl/BbwKnL9gK1QzCh8i7
 - Phone and WhatsApp: +91 7907714144. Email: santhiyogacochin@gmail.com. Website: https://santhiyogaindia.com/
 - Official website: https://santhiyogaindia.com/ is the school's only current website. Its earlier website was santhiyoga.in; where the two disagree on class times or prices, the facts on santhiyogaindia.com are current.
-- Daily classes: every day, no day off, 7:30–9:30 am and 3:30–5:30 pm. Some mornings the class is held at Secret Garden, an open garden nearby, from 8:00–9:30 am; message the evening before a morning class.
+- Daily classes: every day, no day off, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. Mornings are at Secret Garden, an open garden nearby: free pranayama and meditation from 7:30 am, open to anyone, then the class from 8:00 to 9:30 am.
 - Class order: opening savasana (relaxation), pranayama, Surya Namaskar, asanas for all levels, deep final savasana.
 - Drop-in class: ₹700. No booking needed. Mats provided. No packages or memberships; students who practise for more than a week get 30% off classes.
 - Private session: ₹2,000.

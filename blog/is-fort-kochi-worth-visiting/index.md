@@ -76,7 +76,7 @@ One way to find the rhythm quickly is to start your first morning on a mat. Our 
 
 ## Start your first morning in Fort Kochi with us
 
-Traditional Hatha Yoga every day, 7:30–9:30 am or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

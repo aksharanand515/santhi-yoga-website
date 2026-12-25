@@ -48,7 +48,7 @@ What to avoid beforehand: anything fried, anything heavy with dairy, large quant
 
 ## Early morning classes
 
-Morning is the easiest time to get this right, because you have already fasted overnight. Our 7.30 class is almost always practised empty, and students who arrive worried about it usually find by the second day that they prefer it.
+Morning is the easiest time to get this right, because you have already fasted overnight. Our morning class is almost always practised empty, and students who arrive worried about it usually find by the second day that they prefer it.
 
 If you wake genuinely hollow, have something small on rising and let the thirty minutes pass while you wash and walk to the shala. That is enough.
 
@@ -86,7 +86,7 @@ Small amounts, yes. A large volume of water sits in the stomach much like food d
 
 Practise with us in Fort Kochi
 
-If you would like to go further than an article can take you, our [yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, and our [yoga teacher training in Fort Kochi](https://santhiyogaindia.com/teacher-training/) is a 28-day course with four batches in 2027.
+If you would like to go further than an article can take you, our [yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, and our [yoga teacher training in Fort Kochi](https://santhiyogaindia.com/teacher-training/) is a 28-day course with four batches in 2027.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

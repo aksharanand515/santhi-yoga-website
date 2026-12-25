@@ -101,13 +101,13 @@ India runs on Indian Standard Time, UTC+5:30, all year. The gap therefore change
 
 ## When to join your first class
 
-Your first or second morning is often a good time: a slow traditional class gives the day a fixed, early start, which helps the body clock settle. Our classes run every day at 7:30 am and 3:30 pm. When you arrive, **tell the teacher you have just flown in**, rest whenever you need to, and do less than you think you can. Message us the evening before a morning class so we can tell you the venue.
+Your first or second morning is often a good time: a slow traditional class gives the day a fixed, early start, which helps the body clock settle. Our classes run every day at 8 am and 3:30 pm. When you arrive, **tell the teacher you have just flown in**, rest whenever you need to, and do less than you think you can. Mornings are at Secret Garden.
 
 If you are planning a longer stay, see [a week of yoga in Fort Kochi](https://santhiyogaindia.com/blog/yoga-holiday-fort-kochi/), and for the rest of your first days, [things to do in Fort Kochi](https://santhiyogaindia.com/blog/things-to-do-in-fort-kochi/).
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -131,7 +131,7 @@ India is 4 hours 30 minutes ahead of the UK during British summer time and 5 hou
 
 ### Can I join a yoga class the day I arrive in Kochi?
 
-Yes, if you feel up to it. At Santhi Yoga, tell the teacher you have just flown in, rest whenever you need to, and message us the evening before if you plan to come to the 7:30 am class.
+Yes, if you feel up to it. At Santhi Yoga, tell the teacher you have just flown in, rest whenever you need to, and arrive at Secret Garden by 7:30 if you would like to join the free pranayama and meditation first.
 
 ### What exercises can I do on a plane?
 

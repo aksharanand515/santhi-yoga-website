@@ -118,7 +118,7 @@ If you would like to understand the philosophy rather than just the poses, our [
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha classes, open to everyone, every day at 7:30 am and 3:30 pm. No belief required, no booking needed.
+Traditional Hatha classes, open to everyone, every day at 8 am and 3:30 pm. No belief required, no booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

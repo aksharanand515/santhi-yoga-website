@@ -47,7 +47,7 @@ Some historians point instead to the Portuguese, who arrived in Kochi in 1500 an
 
 | Time | What you will see |
 | --- | --- |
-| **6–8 am** | The best hour. Crews at work, soft light, cool air, few people. Ideal before a 7:30 yoga class if you are an early riser, or straight after it. |
+| **6–8 am** | The best hour. Crews at work, soft light, cool air, few people. Ideal before an 8 am yoga class if you are an early riser, or straight after it. |
 | **Late morning** | Nets still worked as the tide allows. Busier, and hot by 11. |
 | **Midday** | Often quiet. Harsh light and little shade. |
 | **Sunset** | The classic photograph: the nets in silhouette against an orange sky. Crowded and cheerful. |
@@ -79,13 +79,13 @@ Our garden pavilion in Chirattapalam, a short walk from the waterfront.
 
 ## Combining the nets with a class
 
-The nets and a yoga class suit the same hour. The morning class runs from 7:30 to 9:30, so you can walk to the nets at 6:30 and then come to class, or come to class first and reach the waterfront by 10 while the nets are still being worked. The school is about twenty minutes’ walk inland, or five minutes by auto-rickshaw.
+The nets and a yoga class suit the same hour. The morning class runs from 8:00 to 9:30 at Secret Garden, after free pranayama and meditation from 7:30, so you can walk to the nets at 6:30 and then come to class, or come to class first and reach the waterfront by 10 while the nets are still being worked. The school is about twenty minutes’ walk inland, or five minutes by auto-rickshaw.
 
 In the afternoon, the 3:30 class ends at 5:30, in good time for the sunset.
 
 ## Nets at dawn, then a class
 
-Traditional Hatha Yoga every day, 7:30–9:30 am or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) or 3:30–5:30 pm. ₹700 a class. No booking and no experience needed; mats provided.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

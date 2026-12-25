@@ -58,7 +58,7 @@ If you would rather compare the seasons before booking, [the best time to visit 
 
 Kerala’s monsoon can occasionally be severe, with flooding in low-lying areas. Keep an eye on local news, follow your guesthouse’s advice, and choose travel insurance that covers weather disruption. Fort Kochi itself generally carries on as normal — but it is always wise to check before a long journey inland.
 
-Rain or shine, the classes run at [7:30 in the morning and 3:30 in the afternoon](https://santhiyogaindia.com/services/#daily-classes). Message us on WhatsApp the evening before and we will tell you where the morning class is.
+Rain or shine, the classes run at [8 in the morning and 3:30 in the afternoon](https://santhiyogaindia.com/services/#daily-classes). Mornings are at Secret Garden, with free pranayama and meditation from 7:30.
 
 ## Common questions
 

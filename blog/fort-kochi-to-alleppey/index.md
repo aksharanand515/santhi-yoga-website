@@ -86,7 +86,7 @@ The morning class in Fort Kochi ends at 9:30, in good time for the drive south.
 
 Most houseboats check in around midday and check out around 9 am the next morning. That fits well with a class before you leave.
 
-Come to the **7:30 am Hatha class** in Fort Kochi, which ends at 9:30. Book a taxi to collect you at about 9:45 and you will be in Alleppey by around noon, stretched and unhurried, with the whole afternoon on the water ahead of you. Some mornings the class is held at a garden nearby from 8:00, so **message us the evening before** and we will tell you where to come.
+Come to the **8 am Hatha class** in Fort Kochi, which ends at 9:30. Book a taxi to collect you at about 9:45 and you will be in Alleppey by around noon, stretched and unhurried, with the whole afternoon on the water ahead of you. The morning class is at **Secret Garden**, and anyone can join the free pranayama and meditation there from 7:30.
 
 Coming back the other way works too: an early houseboat check-out puts you in Fort Kochi in time for the **3:30 pm class**.
 
@@ -96,7 +96,7 @@ If two hours each way is too much, there are quiet backwaters much closer. **Kum
 
 ## Start the day on the mat
 
-Traditional Hatha Yoga every day in Fort Kochi, 7:30–9:30 am and 3:30–5:30 pm. ₹700 a class, mats provided, beginners welcome, no booking needed. Message us the evening before a morning class.
+Traditional Hatha Yoga every day in Fort Kochi, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. ₹700 a class, mats provided, beginners welcome, no booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -122,7 +122,7 @@ Yes. Leave by about 8 am, take a day cruise or a few hours in a shikara from aro
 
 **Can I go to a morning yoga class and still check in to a houseboat?**
 
-Yes. The 7:30 am class in Fort Kochi ends at 9:30. A taxi booked for 9:45 reaches Alleppey by about midday, which suits most houseboat check-ins.
+Yes. The 8 am class in Fort Kochi ends at 9:30. A taxi booked for 9:45 reaches Alleppey by about midday, which suits most houseboat check-ins.
 
 Practise with us in Fort Kochi
 

@@ -59,7 +59,7 @@ These are the questions I would ask if I were choosing a class in a town I did n
 
 ## Where our class fits, and who it does not suit
 
-We teach traditional Hatha Yoga in a garden pavilion in Chirattapalam. Classes run every day, 7:30 to 9:30 in the morning and 3:30 to 5:30 in the afternoon, for ₹700 a class. You walk in; there is nothing to book. Everyone practises in the same room, beginners beside people who have been coming for years.
+We teach traditional Hatha Yoga in a garden pavilion in Chirattapalam. Classes run every day, 8:00 to 9:30 in the morning (after free pranayama and meditation from 7:30) and 3:30 to 5:30 in the afternoon, for ₹700 a class. You walk in; there is nothing to book. Everyone practises in the same room, beginners beside people who have been coming for years.
 
 **Class length**
 
@@ -67,7 +67,7 @@ Two hours
 
 **Times**
 
-7:30–9:30 am, 3:30–5:30 pm
+8:00–9:30 am, 3:30–5:30 pm
 
 **Drop-in**
 
@@ -100,7 +100,7 @@ Still planning? Our [guide to yoga in Fort Kochi](https://santhiyogaindia.com/bl
 
 ## Come and judge ours for yourself
 
-One class tells you more than any list can. Message us the evening before and we will say where the morning class is and what time to arrive. No booking, no commitment.
+One class tells you more than any list can. Come to Secret Garden at 7:30 for free pranayama and meditation, and stay for the 8:00 class. No booking, no commitment.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -112,7 +112,7 @@ There is no single best class. The right one depends on what you want: a walk-in
 
 ### Can I join a yoga class in Fort Kochi without booking?
 
-At our school, yes. Classes run every day at 7:30–9:30 am and 3:30–5:30 pm, cost ₹700 a class, and need no booking. Many schools aimed at visitors do ask you to book ahead, so message before you walk over.
+At our school, yes. Classes run every day at 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, cost ₹700 a class, and need no booking. Many schools aimed at visitors do ask you to book ahead, so message before you walk over.
 
 ### How much does a yoga class in Fort Kochi cost?
 

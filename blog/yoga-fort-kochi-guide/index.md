@@ -1,6 +1,6 @@
 ---
-title: "Yoga in Fort Kochi: Daily Drop-in Classes at 7:30 and 3:30"
-description: "Walk-in two-hour Hatha classes in Fort Kochi every day, 7:30–9:30 am and 3:30–5:30 pm: no booking, mats provided, all levels. What to expect and what to bring."
+title: "Yoga in Fort Kochi: Daily Drop-in Classes at 8:00 and 3:30"
+description: "Walk-in Hatha classes in Fort Kochi daily at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am. No booking, mats provided, all levels."
 url: https://santhiyogaindia.com/blog/yoga-fort-kochi-guide/
 ---
 
@@ -18,7 +18,7 @@ Morning practice in the garden pavilion, Chirattapalam, Fort Kochi.
 
 In short
 
-**Fort Kochi has a small, unhurried yoga scene built around a handful of teachers rather than large studios.** At Santhi School of Yoga & Vedanta Studies you can walk into a two-hour traditional Hatha class twice a day — 7:30–9:30 am and 3:30–5:30 pm — for ₹700 a class, with no booking, no membership and no experience required. Mats are provided. Message the school before the morning class, because it sometimes moves to an open garden venue.
+**Fort Kochi has a small, unhurried yoga scene built around a handful of teachers rather than large studios.** At Santhi School of Yoga & Vedanta Studies you can walk into a traditional Hatha class twice a day — 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm — for ₹700 a class, with no booking, no membership and no experience required. Mats are provided. Mornings are at Secret Garden, an open garden nearby, where anyone can join the free pranayama and meditation from 7:30.
 
 Most people who practise with us in Fort Kochi did not plan to. They came to Kerala for the backwaters, the food, the Chinese fishing nets at sunset — and then found themselves with a free morning and a feeling that their body had spent too long on trains and buses.
 
@@ -26,7 +26,7 @@ This guide is written for exactly that person. It covers what practising yoga he
 
 **Morning class**
 
-7:30–9:30 am at the school
+8:00–9:30 am at Secret Garden
 
 **Afternoon class**
 
@@ -50,7 +50,7 @@ English
 
 **Booking**
 
-Walk in; message first for mornings
+Walk in; free pranayama and meditation from 7:30 am
 
 **Where**
 
@@ -70,19 +70,19 @@ The practical upshot: **you will almost never need to book weeks ahead, but you 
 
 ## Class times at Santhi School of Yoga & Vedanta Studies
 
-These are our actual times. The only thing that varies is the morning venue — some mornings we move the class to Secret Garden, an open garden space nearby, for the pleasure of practising under trees. When we do, the class starts half an hour later.
+These are our actual times. Mornings are at Secret Garden, an open garden space nearby, for the pleasure of practising under trees. From 7:30 I teach pranayama and meditation there, free and open to anyone, and the Hatha class follows at 8:00.
 
 | Class | Time | Venue | Notes |
 | --- | --- | --- | --- |
-| **Morning** | 7:30 – 9:30 am | Santhi Yoga, Chirattapalam | The usual morning class |
-| **Morning** | 8:00 – 9:30 am | Secret Garden | Some mornings only, open-air. **Ask before you come** |
+| **Pranayama** | 7:30 – 8:00 am | Secret Garden | Pranayama and meditation. **Free, anyone can join** |
+| **Morning** | 8:00 – 9:30 am | Secret Garden | Hatha Yoga class, open-air |
 | **Afternoon** | 3:30 – 5:30 pm | Santhi Yoga, Chirattapalam | Every day, venue never changes |
 
 **A drop-in class costs ₹700.** There is no package or membership — you pay for the classes you come to. **If you practise with us for more than a week, classes are 30% off**; just mention it when you message us. For context, yoga sessions in Kochi booked through travel platforms generally start around ₹3,000.
 
 Before the morning class
 
-Because the morning venue moves, send a quick message the evening before and we will tell you where to come and at what time. The afternoon class needs no checking — 3:30 pm at the school, every day.
+Come to Secret Garden by 7:30 if you would like to join the free pranayama and meditation, or by 8:00 for the class. The afternoon class is at 3:30 pm at the school, every day.
 
 [Message us on WhatsApp](https://wa.me/917907714144) or see all the ways to reach us on the [contact page](https://santhiyogaindia.com/contact/).
 
@@ -193,11 +193,11 @@ If you are comparing schools, [the best yoga in Fort Kochi, and how to judge it]
 
 ### Can I join a yoga class in Fort Kochi without booking?
 
-Yes. Classes are walk-in, with no membership or course commitment. Message the school the evening before or the morning of, because the morning class sometimes moves to the Secret Garden venue and the start time shifts by thirty minutes.
+Yes. Classes are walk-in, with no membership or course commitment. The morning class is at Secret Garden from 8:00 to 9:30 am, and anyone can join the free pranayama and meditation there from 7:30.
 
 ### How long is a class?
 
-Two hours. Morning is 7:30–9:30 am at the school, or 8:00–9:30 am when held at Secret Garden. The afternoon class is 3:30–5:30 pm at the school every day.
+Two hours. Morning is 8:00–9:30 am at Secret Garden, after free pranayama and meditation from 7:30 that anyone can join. The afternoon class is 3:30–5:30 pm at the school every day.
 
 ### How much does a yoga class in Fort Kochi cost?
 

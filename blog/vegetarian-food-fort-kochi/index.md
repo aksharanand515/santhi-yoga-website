@@ -74,7 +74,7 @@ A few conventions: the leaf's narrow end points left, you eat with your right ha
 
 The old rule is simple: nothing heavy within two to three hours of practice. In the heat of Kerala it matters more, and most people find their appetite changes anyway within a few days of arriving.
 
-- **Before morning class (7:30 am):** water, tea, perhaps a banana.
+- **Before morning practice (7:30 am):** water, tea, perhaps a banana.
 - **After class:** a full Kerala breakfast, the best meal you will eat all day.
 - **Lunch:** the biggest meal, traditionally, and the one to linger over while it is hot outside.
 - **Before afternoon class (3:30 pm):** keep lunch light, or eat early.
@@ -113,7 +113,7 @@ Much of it is, because coconut oil and coconut milk replace butter and cream. Ch
 
 Practise with us in Fort Kochi
 
-While you are in Fort Kochi, come and practise: our [drop-in yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, with no booking needed. Staying a month? Our [200-hour yoga TTC in Fort Kochi, Kerala](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
+While you are in Fort Kochi, come and practise: our [drop-in yoga classes in Fort Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed. Staying a month? Our [200-hour yoga TTC in Fort Kochi, Kerala](https://santhiyogaindia.com/teacher-training/) runs for 28 days, with four batches in 2027.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

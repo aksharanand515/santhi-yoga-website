@@ -63,7 +63,7 @@ November to February
 
 Fort Kochi is not a yoga resort; it is a real town with a long history, where yoga is taught by a small number of teachers rather than a strip of retreats. That is its strength. You can join a traditional class in the morning without committing to a package, spend the day among Portuguese churches, Jewish Mattancherry and Kathakali, and practise again the next day. It is close to Kerala’s main international airport, and because it is a working town rather than a seasonal beach resort, it does not shut down in the monsoon.
 
-Our classes run every day at 7:30 am and 3:30 pm. Many visitors practise here at the start or end of a Kerala trip.
+Our classes run every day at 8 am and 3:30 pm. Many visitors practise here at the start or end of a Kerala trip.
 
 ## Varkala
 
@@ -98,7 +98,7 @@ If you are choosing between Kerala and North India for a longer training, see [K
 
 ## Practise with us in Fort Kochi
 
-Traditional two-hour Hatha Yoga classes, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. All levels, no booking needed. Message us for the day’s schedule.
+Traditional Hatha Yoga classes, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. All levels, no booking needed. Mornings are at Secret Garden.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 

@@ -62,7 +62,7 @@ Rain or not, the evening performances go on under a roof. A **Kathakali** show t
 
 Our classes run every day, rain or shine, in a garden pavilion in Chirattapalam. Practising to the sound of rain on the roof, in cool, green air, is one of the particular pleasures of Kerala.
 
-- **Morning class, 7:30–9:30 am.** Some mornings it is held at Secret Garden, an open garden nearby, from 8:00. In heavy rain, plans can change, so message us the evening before.
+- **Morning at Secret Garden:** free pranayama and meditation from 7:30, then the class 8:00–9:30 am. In heavy rain, plans can change, so message us if in doubt.
 - **Afternoon class, 3:30–5:30 pm.** Just come to the school. A good way to fill the wettest part of the day.
 
 Bring a towel for the walk over and a dry top to change into. Mats are provided.
@@ -75,7 +75,7 @@ Final rest at the end of class, rain on the roof.
 
 | Time | What |
 | --- | --- |
-| **7:30 am** | Morning yoga class |
+| **7:30 am** | Free pranayama and meditation, then the 8 am yoga class |
 | **10 am** | Breakfast, then an auto to Mattancherry Palace |
 | **11:30 am** | The Synagogue, then the spice warehouses of Jew Town |
 | **1 pm** | A long lunch |
@@ -94,7 +94,7 @@ On a Friday, when Mattancherry is closed, swap it for the churches, the Museum a
 
 ## Yoga, rain or shine
 
-Traditional Hatha Yoga every day, 7:30–9:30 am and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class. No booking, no experience needed; mats provided. Message us the evening before a morning class.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class. No booking, no experience needed; mats provided.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
@@ -112,7 +112,7 @@ The main south-west monsoon runs from about June to September. The north-east mo
 
 **Do yoga classes in Fort Kochi run in the rain?**
 
-At Santhi School of Yoga, yes. Classes run every day, rain or shine, at 7:30 am and 3:30 pm. Message the school the evening before a morning class, as plans can change in heavy rain.
+At Santhi School of Yoga, yes. Classes run every day, rain or shine, at 8 am and 3:30 pm. In heavy rain plans can change, so message us if in doubt.
 
 **Is Mattancherry Palace open on Fridays?**
 

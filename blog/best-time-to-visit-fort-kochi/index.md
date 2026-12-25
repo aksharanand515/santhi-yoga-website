@@ -76,7 +76,7 @@ Whatever the month, the rhythm of a good day in Fort Kochi is the same:
 
 For comfort, November to February. For focus and value, the monsoon. Our [2027 teacher trainings in Fort Kochi](https://santhiyogaindia.com/teacher-training/) start on 1 January, 1 February, 1 April and 1 June, so there are two batches in the cool season, one in the heat and one at the start of the rains.
 
-Daily drop-in classes run all year. If you are only passing through, the 7:30 am class is the coolest and calmest way to start a day here.
+Daily drop-in classes run all year. If you are only passing through, the 8 am class is the coolest and calmest way to start a day here.
 
 ## Common questions
 
@@ -102,7 +102,7 @@ In the last week of December, ending at midnight on 31 December with the burning
 
 Practise with us in Fort Kochi
 
-While you are in Fort Kochi, come and practise: our [yoga classes in Kochi](https://santhiyogaindia.com/services/) run every day at 7:30 am and 3:30 pm, with no booking needed.
+While you are in Fort Kochi, come and practise: our [yoga classes in Kochi](https://santhiyogaindia.com/services/) run every day at 8 am and 3:30 pm, with free pranayama and meditation from 7:30 am and no booking needed.
 
 ![Master Aksharanand A S, founder and teacher at Santhi School of Yoga and Vedanta Studies](https://santhiyogaindia.com/assets/img/master-aksharanand-a-s-800.webp)
 

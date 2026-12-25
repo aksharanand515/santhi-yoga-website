@@ -1,6 +1,6 @@
 ---
 title: "Yoga Classes in Fort Kochi, Kerala | Santhi School of Yoga"
-description: "Walk-in yoga classes in Fort Kochi every day at 7:30 am and 3:30 pm: two-hour Hatha yoga, all levels, no booking. Plus 200-hour teacher training in Kerala."
+description: "Walk-in yoga classes in Fort Kochi every day at 8 am and 3:30 pm: two-hour Hatha yoga, all levels, no booking. Plus 200-hour teacher training in Kerala."
 url: https://santhiyogaindia.com/
 ---
 
@@ -12,7 +12,7 @@ Authentic Hatha Yoga */* Meditation */* Vedanta 28 days in Kerala */* Four batch
 
 [Teacher Training 2027**1–28 Jan · €899 all-inclusive**](https://santhiyogaindia.com/teacher-training/)
 
-**4.9**/5 · Daily classes 7:30 am & 3:30 pm
+**4.9**/5 · Daily classes 8 am & 3:30 pm
 
 ശാന്തി · Santhi
 
@@ -64,7 +64,7 @@ Traditional Hatha Yoga every day of the week: relaxation and breath, sun salutat
 
 **Morning**
 
-7:30am
+8:00am
 
 **Afternoon**
 
@@ -150,7 +150,7 @@ At Santhi School of Yoga & Vedanta Studies in Chirattapalam, Fort Kochi: a tradi
 
 **What time are the drop-in yoga classes?**
 
-Every day, with no day off: 7:30–9:30 am and 3:30–5:30 pm. Some mornings the class moves to Secret Garden, an open garden nearby, from 8:00–9:30 am, so message us on WhatsApp the evening before a morning class.
+Every day, with no day off: 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. Mornings are at Secret Garden, an open garden nearby: free pranayama and meditation from 7:30 am, open to anyone, then the class from 8:00 to 9:30 am.
 
 **How much is a yoga class in Fort Kochi?**
 

@@ -32,7 +32,7 @@ Location
 
 ## Find us in *Fort Kochi*
 
-The school is in Chirattapalam, in Kerala’s historic seaside quarter of Fort Kochi, in the Ernakulam district of Kochi (Cochin). From Cochin International Airport it is about 45 kilometres, around an hour and a half by taxi. From Ernakulam, the public ferry across the harbour takes about twenty minutes. The map below shows where we are. On some mornings the class meets at Secret Garden nearby, so message us the evening before a morning class.
+The school is in Chirattapalam, in Kerala’s historic seaside quarter of Fort Kochi, in the Ernakulam district of Kochi (Cochin). From Cochin International Airport it is about 45 kilometres, around an hour and a half by taxi. From Ernakulam, the public ferry across the harbour takes about twenty minutes. The map below shows where we are. Mornings are at Secret Garden, an open garden nearby: free pranayama and meditation from 7:30 am, open to anyone, then the class from 8:00 to 9:30 am.
 
 **House No 1/1790, Chirattapalam Road**
 Fort Kochi, Kochi, Kerala 682001, India
@@ -49,7 +49,7 @@ WhatsApp on +91 7907714144 is usually quickest, especially to check where the mo
 
 **Do I need to book a daily class in advance?**
 
-No, daily classes are walk-in: every day at 7:30–9:30 am and 3:30–5:30 pm. Some mornings the class moves to Secret Garden, 8:00–9:30 am, so send a message the evening before a morning class.
+No, daily classes are walk-in: every day at 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm. Mornings are at Secret Garden: free pranayama and meditation from 7:30 am, open to anyone, then the class from 8:00 to 9:30 am.
 
 **How do I apply for the teacher training?**
 

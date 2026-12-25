@@ -1,6 +1,6 @@
 ---
 title: "Walk-in Yoga Classes in Fort Kochi | Daily Hatha, All Levels"
-description: "Two-hour Hatha yoga classes in Fort Kochi every day at 7:30 am and 3:30 pm. Walk in, no booking, all levels. Plus private yoga, workshops and online classes."
+description: "Hatha yoga classes in Fort Kochi every day at 8 am and 3:30 pm. Walk in, no booking, all levels. Plus private yoga, workshops and online classes."
 url: https://santhiyogaindia.com/services/
 ---
 
@@ -22,7 +22,7 @@ Two-hour traditional Hatha yoga classes for beginners, travellers and local prac
 
 Each two-hour class follows the traditional order: an opening relaxation to settle the body and mind, pranayama, Surya Namaskar, asanas for all levels, and a deep final relaxation, taught at a pace that suits the students in the room. Come for one class or return every day of your stay; there is no long-term commitment.
 
-- Mornings 7:30–9:30 am
+- Mornings 8:00–9:30 am at Secret Garden, free pranayama and meditation from 7:30
 - Afternoons 3:30–5:30 pm
 - All levels welcome
 - Traditional Hatha approach
@@ -31,7 +31,7 @@ Each two-hour class follows the traditional order: an opening relaxation to sett
 
 ₹700 a class. Practise with us for more than a week and classes are 30% off.
 
-Some mornings the class moves to Secret Garden, an open garden nearby, from 8:00–9:30 am. Message us the evening before and we will tell you where to come.
+Mornings are at Secret Garden, an open garden nearby: free pranayama and meditation from 7:30 am, open to anyone, then the class from 8:00 to 9:30 am.
 
 [Message on WhatsApp](https://wa.me/917907714144) [Book a class](https://santhiyogaindia.com/contact/?interest=Daily%20Yoga%20Classes)
 
@@ -156,7 +156,7 @@ No. Daily classes are open to all levels, and private sessions are shaped around
 
 **What time are the classes?**
 
-Every day, mornings 7:30–9:30 am and afternoons 3:30–5:30 pm. Some mornings the class moves to Secret Garden, 8:00–9:30 am, so message us on WhatsApp the evening before a morning class.
+Every day, mornings 8:00–9:30 am at Secret Garden (with free pranayama and meditation from 7:30) and afternoons 3:30–5:30 pm. Mornings are at Secret Garden: free pranayama and meditation from 7:30 am, open to anyone, then the class from 8:00 to 9:30 am.
 
 **Can I join for just one class?**
 
@@ -164,7 +164,7 @@ Yes. Walk-in classes have no long-term commitment, so travellers can join for a 
 
 **How long is each yoga class?**
 
-Two hours. That is longer than most yoga classes, and deliberate: it leaves room for breathing practice before the postures and a proper twenty-minute relaxation at the end. [Inside a two-hour class](https://santhiyogaindia.com/blog/inside-a-two-hour-hatha-class/)
+Two hours. The afternoon class runs 3:30–5:30 pm; in the morning, free pranayama and meditation from 7:30 lead into the 8:00–9:30 class. That is longer than most yoga classes, and deliberate: it leaves room for breathing practice before the postures and a proper twenty-minute relaxation at the end. [Inside a two-hour class](https://santhiyogaindia.com/blog/inside-a-two-hour-hatha-class/)
 
 **Are there yoga classes for beginners in Fort Kochi?**
 
@@ -176,7 +176,7 @@ The classes follow the traditional order Master Aksharanand trained in within th
 
 **Where should I stay for the morning class?**
 
-Anywhere in Fort Kochi itself is within walking distance of the 7:30 class; the lanes around Chirattapalam are closest. Ernakulam, across the harbour, is too far for a daily practice. [Where to stay in Fort Kochi](https://santhiyogaindia.com/blog/where-to-stay-in-fort-kochi/)
+Anywhere in Fort Kochi itself is within walking distance of the morning class; the lanes around Chirattapalam are closest. Ernakulam, across the harbour, is too far for a daily practice. [Where to stay in Fort Kochi](https://santhiyogaindia.com/blog/where-to-stay-in-fort-kochi/)
 
 **How much does a class cost?**
 

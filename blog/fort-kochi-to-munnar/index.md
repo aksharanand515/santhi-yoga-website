@@ -72,7 +72,7 @@ The morning class in Fort Kochi ends at 9:30, early enough to reach Munnar in da
 
 ## A morning class, then the hills
 
-Come to the **7:30 am Hatha class** in Fort Kochi, which ends at 9:30, and have your driver collect you at about 10. You will reach Munnar in the middle of the afternoon, with time to settle in before the light goes. Some mornings the class is held at a garden nearby from 8:00, so **message us the evening before** and we will tell you where to come.
+Come to the **8 am Hatha class** in Fort Kochi, which ends at 9:30, and have your driver collect you at about 10. You will reach Munnar in the middle of the afternoon, with time to settle in before the light goes. The morning class is at **Secret Garden**, and anyone can join the free pranayama and meditation there from 7:30.
 
 Coming back, leave Munnar by about 9 am after breakfast to be in Fort Kochi for the **3:30 pm class**. Four hours in a car is exactly what a slow two-hour practice is good for.
 
@@ -84,7 +84,7 @@ If you would like to practise up there, our [seven-day retreats with Samya Retre
 
 ## Practise in Fort Kochi before you go
 
-Traditional Hatha Yoga every day, 7:30–9:30 am and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class, mats provided, beginners welcome, no booking needed.
+Traditional Hatha Yoga every day, 8:00–9:30 am (with free pranayama and meditation from 7:30) and 3:30–5:30 pm, in a garden pavilion in Fort Kochi. ₹700 a class, mats provided, beginners welcome, no booking needed.
 
 [Message on WhatsApp](https://wa.me/917907714144) [See all classes](https://santhiyogaindia.com/services/)
 
